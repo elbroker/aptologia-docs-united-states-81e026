@@ -1,0 +1,12 @@
+# 19 3-Bedroom Apartments for Rent in Winthrop Town, MA
+
+> 3-Bedroom Apartments for Rent in Winthrop Town, MA: 19 listings, from $2,830. Median $3,200/mo. Prices in USD per month. Figures from active listings,…
+
+## Data summary
+
+1. How many 3-bedroom apartments for rent in Winthrop Town, MA are there? 19 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 3-bedroom apartments for rent in Winthrop Town, MA? There are 19 3-bedroom apartments for rent in Winthrop Town, MA today. The median rent is $3,200 per month; 8 in 10 are between $2,830 and $3,800. Per sq ft: $2.55.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/winthrop-town-ma/3-bedrooms](https://www.aptologia.com/us/rent/winthrop-town-ma/3-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

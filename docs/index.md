@@ -1,0 +1,604 @@
+# US Housing & Demographic Data: United States — Aptologia (600 pages)
+
+Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4.0). Each page links directly to aptologia.com/us.
+
+- [1,776 Houses for Rent in Fort Worth, TX Under $3,000](us-rent-fort-worth-tx-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/houses-under-3000>
+- [1-Bedroom Apartments for Rent in Sellwood-Moreland, Portland, OR](us-rent-portland-or-sellwood-moreland-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/portland-or/sellwood-moreland/1-bedroom>
+- [1-Bedroom Apartments for Rent in ZIP 77573 (League City area)](us-rent-league-city-tx-77573-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/league-city-tx/77573/1-bedroom>
+- [1-Bedroom Apartments for Rent in ZIP 84032 (Independence area)](us-rent-independence-ut-84032-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/independence-ut/84032/1-bedroom>
+- [1-Bedroom Apartments for Rent in ZIP 90404 (Santa Monica area)](us-rent-santa-monica-ca-90404-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/santa-monica-ca/90404/1-bedroom>
+- [10 1-Bedroom Apartments for Rent in Kayak Point, WA Under $1,800](us-rent-kayak-point-wa-1-bedroom-under-1800.md) — source: <https://www.aptologia.com/us/rent/kayak-point-wa/1-bedroom-under-1800>
+- [10 1-Bedroom Apartments for Rent in Lago Vista, TX Under $1,800](us-rent-lago-vista-tx-1-bedroom-under-1800.md) — source: <https://www.aptologia.com/us/rent/lago-vista-tx/1-bedroom-under-1800>
+- [10 1-Bedroom Apartments for Rent in ZIP 55792 (Virginia area)](us-rent-virginia-mn-55792-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/virginia-mn/55792/1-bedroom>
+- [10 2-Bedroom Apartments for Rent in ZIP 55386 (Victoria area)](us-rent-victoria-mn-55386-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/victoria-mn/55386/2-bedrooms>
+- [10 2-Bedroom Houses for Rent in ZIP 54729 (Lake Hallie area)](us-rent-lake-hallie-wi-54729-2-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/lake-hallie-wi/54729/2-bedroom-houses>
+- [10 3-Bedroom Apartments for Rent in Liberty, TX Under $4,000](us-rent-liberty-tx-3-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/liberty-tx/3-bedrooms-under-4000>
+- [10 3-Bedroom Apartments for Rent in ZIP 02460 (Newton area)](us-rent-newton-ma-02460-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/newton-ma/02460/3-bedrooms>
+- [10 3-Bedroom Homes for Rent in Gladewater, TX (from $1,250)](us-rent-gladewater-tx-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/gladewater-tx/3-bedrooms>
+- [10 3-Bedroom Homes for Rent in Library Village, Toledo, OH](us-rent-toledo-oh-library-village-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/toledo-oh/library-village/3-bedrooms>
+- [10 3-Bedroom Homes for Rent in ZIP 36079 (Troy area)](us-rent-troy-al-36079-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/troy-al/36079/3-bedrooms>
+- [10 4+ Bedroom Apartments for Rent in ZIP 01602 (Worcester area)](us-rent-worcester-ma-01602-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/worcester-ma/01602/4-bedrooms>
+- [10 4+ Bedroom Homes for Rent in Alvarado, TX (from $2,200)](us-rent-alvarado-tx-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/alvarado-tx/4-bedrooms>
+- [10 4+ Bedroom Homes for Rent in ZIP 84058 (Orem area)](us-rent-orem-ut-84058-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/orem-ut/84058/4-bedrooms>
+- [10 4+ Bedroom Homes for Rent in ZIP 98662 (Vancouver area)](us-rent-vancouver-wa-98662-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/vancouver-wa/98662/4-bedrooms>
+- [10 Apartments for Rent in ZIP 70615 (Lake Charles area) Under $1,200](us-rent-lake-charles-la-70615-under-1200.md) — source: <https://www.aptologia.com/us/rent/lake-charles-la/70615/under-1200>
+- [10 Apartments for Rent in ZIP 77465 (Palacios area) Under $1,800](us-rent-palacios-tx-77465-under-1800.md) — source: <https://www.aptologia.com/us/rent/palacios-tx/77465/under-1800>
+- [10 Apartments for Rent in ZIP 78610 (Buda area) with Washer and Dryer](us-rent-buda-tx-78610-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/buda-tx/78610/washer-dryer>
+- [10 Cheap Apartments for Rent in ZIP 76240 (Gainesville area) Under $1,200](us-rent-gainesville-tx-76240-cheap.md) — source: <https://www.aptologia.com/us/rent/gainesville-tx/76240/cheap>
+- [10 Furnished Apartments for Rent in Candler-McAfee, GA](us-rent-candler-mcafee-ga-furnished.md) — source: <https://www.aptologia.com/us/rent/candler-mcafee-ga/furnished>
+- [10 Houses for Rent in Iowa Colony, TX Under $1,800](us-rent-iowa-colony-tx-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/iowa-colony-tx/houses-under-1800>
+- [10 Houses for Rent in ZIP 07040 (Vauxhall area) (from $2,425)](us-rent-vauxhall-nj-07040-houses.md) — source: <https://www.aptologia.com/us/rent/vauxhall-nj/07040/houses>
+- [10 Pet-Friendly Apartments for Rent in ZIP 02766 (Norton Center area)](us-rent-norton-center-ma-02766-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/norton-center-ma/02766/pet-friendly>
+- [10 Townhomes for Rent in ZIP 85382 (Peoria area) (from $1,594)](us-rent-peoria-az-85382-townhomes.md) — source: <https://www.aptologia.com/us/rent/peoria-az/85382/townhomes>
+- [100 2-Bedroom Apartments for Rent in ZIP 75211 (Dallas area)](us-rent-dallas-tx-75211-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/75211/2-bedrooms>
+- [102 2-Bedroom Apartments for Rent in ZIP 97402 (Eugene area)](us-rent-eugene-or-97402-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/eugene-or/97402/2-bedrooms>
+- [103 3-Bedroom Apartments for Rent in ZIP 85208 (Mesa area)](us-rent-mesa-az-85208-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/mesa-az/85208/3-bedrooms>
+- [106 Apartments for Rent in ZIP 46032 (Carmel area) Under $2,000](us-rent-carmel-in-46032-under-2000.md) — source: <https://www.aptologia.com/us/rent/carmel-in/46032/under-2000>
+- [11 1-Bedroom Apartments for Rent in Lakeway, TX (from $1,188)](us-rent-lakeway-tx-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/lakeway-tx/1-bedroom>
+- [11 1-Bedroom Apartments for Rent in ZIP 60603 (Chicago area)](us-rent-chicago-il-60603-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/chicago-il/60603/1-bedroom>
+- [11 1-Bedroom Houses for Rent in Lyles-Crouch, Alexandria, VA](us-rent-alexandria-va-lyles-crouch-1-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/alexandria-va/lyles-crouch/1-bedroom-houses>
+- [11 2-Bedroom Apartments for Rent in Cherryville, NC](us-rent-cherryville-nc-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/cherryville-nc/2-bedrooms>
+- [11 2-Bedroom Apartments for Rent in Gulf Breeze, FL Under $2,000](us-rent-gulf-breeze-fl-2-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/gulf-breeze-fl/2-bedrooms-under-2000>
+- [11 3-Bedroom Apartments for Rent in Mason, OH Under $2,500](us-rent-mason-oh-3-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/mason-oh/3-bedrooms-under-2500>
+- [11 3-Bedroom Apartments for Rent in Pepper Pike, OH Under $1,800](us-rent-pepper-pike-oh-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/pepper-pike-oh/3-bedrooms-under-1800>
+- [11 3-Bedroom Homes for Rent in ZIP 08755 (Toms River area)](us-rent-toms-river-nj-08755-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/toms-river-nj/08755/3-bedrooms>
+- [11 4+ Bedroom Homes for Rent in ZIP 98106 (Seattle area)](us-rent-seattle-wa-98106-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/98106/4-bedrooms>
+- [11 4+-Bedroom Houses for Rent in ZIP 30269 (Peachtree City area)](us-rent-peachtree-city-ga-30269-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/peachtree-city-ga/30269/4-bedroom-houses>
+- [11 4+-Bedroom Houses for Rent in ZIP 75287 (Dallas area)](us-rent-dallas-tx-75287-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/75287/4-bedroom-houses>
+- [11 Apartments for Rent in East Meadow, NY Under $2,500](us-rent-east-meadow-ny-under-2500.md) — source: <https://www.aptologia.com/us/rent/east-meadow-ny/under-2500>
+- [11 Apartments for Rent in Maywood, IL Under $1,800](us-rent-maywood-il-under-1800.md) — source: <https://www.aptologia.com/us/rent/maywood-il/under-1800>
+- [11 Apartments for Rent in ZIP 10923 (West Haverstraw area) Under $2,500](us-rent-west-haverstraw-ny-10923-under-2500.md) — source: <https://www.aptologia.com/us/rent/west-haverstraw-ny/10923/under-2500>
+- [11 Apartments for Rent in ZIP 18917 (Dublin area) Under $2,000](us-rent-dublin-pa-18917-under-2000.md) — source: <https://www.aptologia.com/us/rent/dublin-pa/18917/under-2000>
+- [11 Apartments for Rent in ZIP 30093 (Norcross area) Under $1,000](us-rent-norcross-ga-30093-under-1000.md) — source: <https://www.aptologia.com/us/rent/norcross-ga/30093/under-1000>
+- [11 Apartments for Rent in ZIP 92276 (Thousand Palms area) Under $2,500](us-rent-thousand-palms-ca-92276-under-2500.md) — source: <https://www.aptologia.com/us/rent/thousand-palms-ca/92276/under-2500>
+- [11 Cheap Apartments for Rent in ZIP 49508 (Kentwood area) Under $1,200](us-rent-kentwood-mi-49508-cheap.md) — source: <https://www.aptologia.com/us/rent/kentwood-mi/49508/cheap>
+- [11 Cheap Apartments for Rent in ZIP 75114 (Crandall area) Under $1,800](us-rent-crandall-tx-75114-cheap.md) — source: <https://www.aptologia.com/us/rent/crandall-tx/75114/cheap>
+- [11 Houses for Rent in Azalea Park, Orlando, FL (from $750)](us-rent-orlando-fl-azalea-park-houses.md) — source: <https://www.aptologia.com/us/rent/orlando-fl/azalea-park/houses>
+- [11 Houses for Rent in ZIP 48152 (Livonia area) (from $1,800)](us-rent-livonia-mi-48152-houses.md) — source: <https://www.aptologia.com/us/rent/livonia-mi/48152/houses>
+- [11 Houses for Rent in ZIP 84101 (Salt Lake City area)](us-rent-salt-lake-city-ut-84101-houses.md) — source: <https://www.aptologia.com/us/rent/salt-lake-city-ut/84101/houses>
+- [111 Studio Apartments for Rent in ZIP 77006 (Houston area)](us-rent-houston-tx-77006-studios.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77006/studios>
+- [114 3-Bedroom Apartments for Rent in ZIP 27834 (Greenville area)](us-rent-greenville-nc-27834-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/greenville-nc/27834/3-bedrooms>
+- [115 Houses for Rent in Gainesville, FL Under $1,800](us-rent-gainesville-fl-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/gainesville-fl/houses-under-1800>
+- [116 2-Bedroom Apartments for Rent in ZIP 33914 (Cape Coral area)](us-rent-cape-coral-fl-33914-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/cape-coral-fl/33914/2-bedrooms>
+- [12 1-Bedroom Apartments for Rent in Maumee, OH Under $1,000](us-rent-maumee-oh-1-bedroom-under-1000.md) — source: <https://www.aptologia.com/us/rent/maumee-oh/1-bedroom-under-1000>
+- [12 1-Bedroom Apartments for Rent in Timberwood Park, TX Under $1,500](us-rent-timberwood-park-tx-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/timberwood-park-tx/1-bedroom-under-1500>
+- [12 1-Bedroom Apartments for Rent in ZIP 21502 (Cumberland area)](us-rent-cumberland-md-21502-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/cumberland-md/21502/1-bedroom>
+- [12 2-Bedroom Apartments for Rent in Downtown Salem District, Salem, MA](us-rent-salem-ma-downtown-salem-district-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/salem-ma/downtown-salem-district/2-bedrooms>
+- [12 2-Bedroom Apartments for Rent in Maplewood, Vancouver, WA](us-rent-vancouver-wa-maplewood-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/vancouver-wa/maplewood/2-bedrooms>
+- [12 2-Bedroom Apartments for Rent in ZIP 55127 (North Oaks area)](us-rent-north-oaks-mn-55127-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/north-oaks-mn/55127/2-bedrooms>
+- [12 2-Bedroom Apartments for Rent in ZIP 98021 (Bothell area)](us-rent-bothell-wa-98021-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/bothell-wa/98021/2-bedrooms>
+- [12 2-Bedroom Houses for Rent in ZIP 98133 (Seattle area)](us-rent-seattle-wa-98133-2-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/98133/2-bedroom-houses>
+- [12 3-Bedroom Apartments for Rent in ZIP 98444 (Tacoma area)](us-rent-tacoma-wa-98444-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/tacoma-wa/98444/3-bedrooms>
+- [12 3-Bedroom Homes for Rent in Hempstead, NY (from $3,410)](us-rent-hempstead-ny-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hempstead-ny/3-bedrooms>
+- [12 3-Bedroom Homes for Rent in ZIP 45241 (Sharonville area)](us-rent-sharonville-oh-45241-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/sharonville-oh/45241/3-bedrooms>
+- [12 4+-Bedroom Houses for Rent in Lakewood, OH (from $2,150)](us-rent-lakewood-oh-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/lakewood-oh/4-bedroom-houses>
+- [12 Apartments for Rent in Lincolnton, NC Under $1,200](us-rent-lincolnton-nc-under-1200.md) — source: <https://www.aptologia.com/us/rent/lincolnton-nc/under-1200>
+- [12 Apartments for Rent in Valparaiso, FL Under $2,500](us-rent-valparaiso-fl-under-2500.md) — source: <https://www.aptologia.com/us/rent/valparaiso-fl/under-2500>
+- [12 Apartments for Rent in Wallington, NJ Under $2,000](us-rent-wallington-nj-under-2000.md) — source: <https://www.aptologia.com/us/rent/wallington-nj/under-2000>
+- [12 Apartments for Rent in ZIP 01027 (Easthampton Town area) Under $1,800](us-rent-easthampton-town-ma-01027-under-1800.md) — source: <https://www.aptologia.com/us/rent/easthampton-town-ma/01027/under-1800>
+- [12 Apartments for Rent in ZIP 02066 (Scituate area) Under $3,000](us-rent-scituate-ma-02066-under-3000.md) — source: <https://www.aptologia.com/us/rent/scituate-ma/02066/under-3000>
+- [12 Apartments for Rent in ZIP 02118 (Boston area) Under $1,800](us-rent-boston-ma-02118-under-1800.md) — source: <https://www.aptologia.com/us/rent/boston-ma/02118/under-1800>
+- [12 Apartments for Rent in ZIP 23663 (Hampton area) Under $1,500](us-rent-hampton-va-23663-under-1500.md) — source: <https://www.aptologia.com/us/rent/hampton-va/23663/under-1500>
+- [12 Apartments for Rent in ZIP 61802 (Urbana area) Under $1,000](us-rent-urbana-il-61802-under-1000.md) — source: <https://www.aptologia.com/us/rent/urbana-il/61802/under-1000>
+- [12 Apartments for Rent in ZIP 71301 (Alexandria area) Under $800](us-rent-alexandria-la-71301-under-800.md) — source: <https://www.aptologia.com/us/rent/alexandria-la/71301/under-800>
+- [12 Apartments for Rent in ZIP 97023 (Estacada area) Under $1,500](us-rent-estacada-or-97023-under-1500.md) — source: <https://www.aptologia.com/us/rent/estacada-or/97023/under-1500>
+- [12 Cheap Apartments for Rent in Mantoloking, NJ Under $4,000](us-rent-mantoloking-nj-cheap.md) — source: <https://www.aptologia.com/us/rent/mantoloking-nj/cheap>
+- [12 Houses for Rent in Carpentersville, IL (from $1,955)](us-rent-carpentersville-il-houses.md) — source: <https://www.aptologia.com/us/rent/carpentersville-il/houses>
+- [12 Pet-Friendly Apartments for Rent in Croft, Charlotte, NC](us-rent-charlotte-nc-croft-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/croft/pet-friendly>
+- [12 Studio Apartments for Rent in Redmond, WA Under $1,500](us-rent-redmond-wa-studios-under-1500.md) — source: <https://www.aptologia.com/us/rent/redmond-wa/studios-under-1500>
+- [12 Studio Apartments for Rent in ZIP 37211 (Nashville area)](us-rent-nashville-tn-37211-studios.md) — source: <https://www.aptologia.com/us/rent/nashville-tn/37211/studios>
+- [124 Apartments for Rent in ZIP 47130 (Jeffersonville area) Under $2,000](us-rent-jeffersonville-in-47130-under-2000.md) — source: <https://www.aptologia.com/us/rent/jeffersonville-in/47130/under-2000>
+- [125 Apartments for Rent in ZIP 78413 (Corpus Christi area) Under $2,000](us-rent-corpus-christi-tx-78413-under-2000.md) — source: <https://www.aptologia.com/us/rent/corpus-christi-tx/78413/under-2000>
+- [127 3-Bedroom Houses for Rent in Palm Bay, FL (from $1,629)](us-rent-palm-bay-fl-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/palm-bay-fl/3-bedroom-houses>
+- [128 Apartments for Rent in ZIP 80301 (Boulder area) Under $2,000](us-rent-boulder-co-80301-under-2000.md) — source: <https://www.aptologia.com/us/rent/boulder-co/80301/under-2000>
+- [13 1-Bedroom Apartments for Rent in Pasadena, CA Under $1,500](us-rent-pasadena-ca-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/pasadena-ca/1-bedroom-under-1500>
+- [13 1-Bedroom Apartments for Rent in ZIP 32025 (Lake City area)](us-rent-lake-city-fl-32025-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/lake-city-fl/32025/1-bedroom>
+- [13 2-Bedroom Houses for Rent in Rio Verde, AZ (from $3,600)](us-rent-rio-verde-az-2-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/rio-verde-az/2-bedroom-houses>
+- [13 3-Bedroom Homes for Rent in Southern Orchards, Columbus, OH](us-rent-columbus-oh-southern-orchards-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/southern-orchards/3-bedrooms>
+- [13 Apartments for Rent in Gulf Breeze, FL Under $1,500](us-rent-gulf-breeze-fl-under-1500.md) — source: <https://www.aptologia.com/us/rent/gulf-breeze-fl/under-1500>
+- [13 Apartments for Rent in Tallulah Falls, GA Under $3,000](us-rent-tallulah-falls-ga-under-3000.md) — source: <https://www.aptologia.com/us/rent/tallulah-falls-ga/under-3000>
+- [13 Apartments for Rent in ZIP 60301 (Oak Park area) Under $2,000](us-rent-oak-park-il-60301-under-2000.md) — source: <https://www.aptologia.com/us/rent/oak-park-il/60301/under-2000>
+- [13 Cheap Apartments for Rent in ZIP 85381 (Peoria area) Under $1,500](us-rent-peoria-az-85381-cheap.md) — source: <https://www.aptologia.com/us/rent/peoria-az/85381/cheap>
+- [13 Houses for Rent in ZIP 30721 (Dalton area) (from $990)](us-rent-dalton-ga-30721-houses.md) — source: <https://www.aptologia.com/us/rent/dalton-ga/30721/houses>
+- [13 Luxury Apartments for Rent in ZIP 29649 (Greenwood area)](us-rent-greenwood-sc-29649-luxury.md) — source: <https://www.aptologia.com/us/rent/greenwood-sc/29649/luxury>
+- [13 Luxury Apartments for Rent in ZIP 97212 (Portland area)](us-rent-portland-or-97212-luxury.md) — source: <https://www.aptologia.com/us/rent/portland-or/97212/luxury>
+- [13 Pet-Friendly Apartments for Rent in ZIP 76205 (Denton area)](us-rent-denton-tx-76205-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/denton-tx/76205/pet-friendly>
+- [13 Studio Apartments for Rent in ZIP 93703 (Fresno area)](us-rent-fresno-ca-93703-studios.md) — source: <https://www.aptologia.com/us/rent/fresno-ca/93703/studios>
+- [13 Townhomes for Rent in Everett, WA (from $1,799)](us-rent-everett-wa-townhomes.md) — source: <https://www.aptologia.com/us/rent/everett-wa/townhomes>
+- [130 Apartments for Rent in ZIP 93727 (Fresno area) Under $2,500](us-rent-fresno-ca-93727-under-2500.md) — source: <https://www.aptologia.com/us/rent/fresno-ca/93727/under-2500>
+- [135 Apartments for Rent in ZIP 30354 (Atlanta area) Under $1,800](us-rent-atlanta-ga-30354-under-1800.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/30354/under-1800>
+- [139 Apartments for Rent in ZIP 78148 (Universal City area) Under $1,800](us-rent-universal-city-tx-78148-under-1800.md) — source: <https://www.aptologia.com/us/rent/universal-city-tx/78148/under-1800>
+- [14 1-Bedroom Apartments for Rent in ZIP 23114 (Midlothian area)](us-rent-midlothian-va-23114-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/midlothian-va/23114/1-bedroom>
+- [14 2-Bedroom Apartments for Rent in Dripping Springs, TX Under $2,500](us-rent-dripping-springs-tx-2-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/dripping-springs-tx/2-bedrooms-under-2500>
+- [14 2-Bedroom Apartments for Rent in Village of La Jolla, San Diego, CA](us-rent-san-diego-ca-village-of-la-jolla-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-diego-ca/village-of-la-jolla/2-bedrooms>
+- [14 3-Bedroom Apartments for Rent in The Hill, New Haven, CT](us-rent-new-haven-ct-the-hill-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/new-haven-ct/the-hill/3-bedrooms>
+- [14 3-Bedroom Apartments for Rent in Walla Walla, WA Under $2,500](us-rent-walla-walla-wa-3-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/walla-walla-wa/3-bedrooms-under-2500>
+- [14 3-Bedroom Homes for Rent in ZIP 08816 (Central Nj area)](us-rent-central-nj-nj-08816-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/central-nj-nj/08816/3-bedrooms>
+- [14 3-Bedroom Houses for Rent in ZIP 27701 (Durham area)](us-rent-durham-nc-27701-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/durham-nc/27701/3-bedroom-houses>
+- [14 3-Bedroom Houses for Rent in ZIP 63701 (Cape Girardeau area)](us-rent-cape-girardeau-mo-63701-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/cape-girardeau-mo/63701/3-bedroom-houses>
+- [14 4+ Bedroom Homes for Rent in ZIP 07047 (Nueva York area)](us-rent-nueva-york-nj-07047-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/nueva-york-nj/07047/4-bedrooms>
+- [14 Apartments for Rent in Hayti, Durham, NC Under $2,000](us-rent-durham-nc-hayti-under-2000.md) — source: <https://www.aptologia.com/us/rent/durham-nc/hayti/under-2000>
+- [14 Apartments for Rent in South River, NJ Under $2,000](us-rent-south-river-nj-under-2000.md) — source: <https://www.aptologia.com/us/rent/south-river-nj/under-2000>
+- [14 Apartments for Rent in ZIP 95123 (San Jose area) Under $2,500](us-rent-san-jose-ca-95123-under-2500.md) — source: <https://www.aptologia.com/us/rent/san-jose-ca/95123/under-2500>
+- [14 Cheap Apartments for Rent in ZIP 55042 (Lake Elmo area) Under $2,000](us-rent-lake-elmo-mn-55042-cheap.md) — source: <https://www.aptologia.com/us/rent/lake-elmo-mn/55042/cheap>
+- [14 Homes for Rent in South Ozone Park, Queens, NY (from $2,360)](us-rent-queens-ny-south-ozone-park.md) — source: <https://www.aptologia.com/us/rent/queens-ny/south-ozone-park>
+- [14 Houses for Rent in Fleming Island, FL Under $4,000](us-rent-fleming-island-fl-houses-under-4000.md) — source: <https://www.aptologia.com/us/rent/fleming-island-fl/houses-under-4000>
+- [14 Houses for Rent in Walla Walla, WA Under $1,800](us-rent-walla-walla-wa-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/walla-walla-wa/houses-under-1800>
+- [14 Houses for Rent in ZIP 37110 (McMinnville area) (from $1,246)](us-rent-mcminnville-tn-37110-houses.md) — source: <https://www.aptologia.com/us/rent/mcminnville-tn/37110/houses>
+- [14 Luxury Apartments for Rent in Ellensburg, WA (from $2,415)](us-rent-ellensburg-wa-luxury.md) — source: <https://www.aptologia.com/us/rent/ellensburg-wa/luxury>
+- [14 Luxury Apartments for Rent in ZIP 50312 (Des Moines area)](us-rent-des-moines-ia-50312-luxury.md) — source: <https://www.aptologia.com/us/rent/des-moines-ia/50312/luxury>
+- [14 Luxury Apartments for Rent in ZIP 98506 (Olympia area)](us-rent-olympia-wa-98506-luxury.md) — source: <https://www.aptologia.com/us/rent/olympia-wa/98506/luxury>
+- [14 Pet-Friendly Apartments for Rent in Lacey, WA (from $1,661)](us-rent-lacey-wa-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/lacey-wa/pet-friendly>
+- [14 Studio Apartments for Rent in Beverly Grove, Los Angeles, CA](us-rent-los-angeles-ca-beverly-grove-studios.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/beverly-grove/studios>
+- [14 Townhomes for Rent in ZIP 70003 (Metairie area) (from $1,967)](us-rent-metairie-la-70003-townhomes.md) — source: <https://www.aptologia.com/us/rent/metairie-la/70003/townhomes>
+- [140 3-Bedroom Apartments for Rent in Goodyear, AZ Under $2,500](us-rent-goodyear-az-3-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/goodyear-az/3-bedrooms-under-2500>
+- [143 2-Bedroom Apartments for Rent in North Hollywood, Los Angeles, CA](us-rent-los-angeles-ca-north-hollywood-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/north-hollywood/2-bedrooms>
+- [15 1-Bedroom Apartments for Rent in ZIP 91311 (Los Angeles area)](us-rent-los-angeles-ca-91311-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/91311/1-bedroom>
+- [15 2-Bedroom Homes for Rent in ZIP 63147 (St. Louis area)](us-rent-st-louis-mo-63147-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/st-louis-mo/63147/2-bedrooms>
+- [15 3-Bedroom Apartments for Rent in ZIP 98021 (Bothell area)](us-rent-bothell-wa-98021-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/bothell-wa/98021/3-bedrooms>
+- [15 3-Bedroom Homes for Rent in ZIP 80228 (Lakewood area)](us-rent-lakewood-co-80228-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lakewood-co/80228/3-bedrooms>
+- [15 4+ Bedroom Homes for Rent in ZIP 47303 (Muncie area)](us-rent-muncie-in-47303-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/muncie-in/47303/4-bedrooms>
+- [15 4+-Bedroom Houses for Rent in ZIP 45701 (Athens area)](us-rent-athens-oh-45701-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/athens-oh/45701/4-bedroom-houses>
+- [15 Apartments for Rent in Pine Island, TX Under $800](us-rent-pine-island-tx-under-800.md) — source: <https://www.aptologia.com/us/rent/pine-island-tx/under-800>
+- [15 Apartments for Rent in ZIP 06437 (Guilford Center area) Under $3,000](us-rent-guilford-center-ct-06437-under-3000.md) — source: <https://www.aptologia.com/us/rent/guilford-center-ct/06437/under-3000>
+- [15 Apartments for Rent in ZIP 37379 (Mowbray Mountain area) Under $1,500](us-rent-mowbray-mountain-tn-37379-under-1500.md) — source: <https://www.aptologia.com/us/rent/mowbray-mountain-tn/37379/under-1500>
+- [15 Apartments for Rent in ZIP 48442 (Holly area) Under $1,500](us-rent-holly-mi-48442-under-1500.md) — source: <https://www.aptologia.com/us/rent/holly-mi/48442/under-1500>
+- [15 Apartments for Rent in ZIP 81635 (Battlement Mesa area) Under $2,500](us-rent-battlement-mesa-co-81635-under-2500.md) — source: <https://www.aptologia.com/us/rent/battlement-mesa-co/81635/under-2500>
+- [15 Apartments for Rent in ZIP 95037 (San Jose area) with a Pool](us-rent-san-jose-ca-95037-with-pool.md) — source: <https://www.aptologia.com/us/rent/san-jose-ca/95037/with-pool>
+- [15 Cheap Apartments for Rent in Chicago Lawn, Chicago, IL Under $1,200](us-rent-chicago-il-chicago-lawn-cheap.md) — source: <https://www.aptologia.com/us/rent/chicago-il/chicago-lawn/cheap>
+- [15 Duplexes for Rent in Fayetteville, NC (from $777)](us-rent-fayetteville-nc-duplexes.md) — source: <https://www.aptologia.com/us/rent/fayetteville-nc/duplexes>
+- [15 Houses for Rent in North Miami Beach, North Miami, FL](us-rent-north-miami-fl-north-miami-beach-houses.md) — source: <https://www.aptologia.com/us/rent/north-miami-fl/north-miami-beach/houses>
+- [15 Houses for Rent in ZIP 47201 (Columbus area) (from $1,260)](us-rent-columbus-in-47201-houses.md) — source: <https://www.aptologia.com/us/rent/columbus-in/47201/houses>
+- [150 4+-Bedroom Houses for Rent in South Fulton, GA (from $1,792)](us-rent-south-fulton-ga-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/south-fulton-ga/4-bedroom-houses>
+- [158 Apartments for Rent in ZIP 45206 (Cincinnati area)](us-rent-cincinnati-oh-45206.md) — source: <https://www.aptologia.com/us/rent/cincinnati-oh/45206>
+- [16 3-Bedroom Apartments for Rent in ZIP 43212 (Columbus area)](us-rent-columbus-oh-43212-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/43212/3-bedrooms>
+- [16 3-Bedroom Homes for Rent in ZIP 21122 (Lake Shore area)](us-rent-lake-shore-md-21122-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lake-shore-md/21122/3-bedrooms>
+- [16 3-Bedroom Houses for Rent in ZIP 48198 (Ypsilanti area)](us-rent-ypsilanti-mi-48198-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/ypsilanti-mi/48198/3-bedroom-houses>
+- [16 Apartments for Rent in Gonzales, TX Under $1,800](us-rent-gonzales-tx-under-1800.md) — source: <https://www.aptologia.com/us/rent/gonzales-tx/under-1800>
+- [16 Apartments for Rent in West Tampa, Tampa, FL Under $2,000](us-rent-tampa-fl-west-tampa-under-2000.md) — source: <https://www.aptologia.com/us/rent/tampa-fl/west-tampa/under-2000>
+- [16 Apartments for Rent in ZIP 21231 (Baltimore area) with Washer and Dryer](us-rent-baltimore-md-21231-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/baltimore-md/21231/washer-dryer>
+- [16 Apartments for Rent in ZIP 50313 (Des Moines area) Under $800](us-rent-des-moines-ia-50313-under-800.md) — source: <https://www.aptologia.com/us/rent/des-moines-ia/50313/under-800>
+- [16 Apartments for Rent in ZIP 54455 (Kronenwetter area) Under $1,500](us-rent-kronenwetter-wi-54455-under-1500.md) — source: <https://www.aptologia.com/us/rent/kronenwetter-wi/54455/under-1500>
+- [16 Condos for Rent in ZIP 77356 (Montgomery area) (from $1,063)](us-rent-montgomery-tx-77356-condos.md) — source: <https://www.aptologia.com/us/rent/montgomery-tx/77356/condos>
+- [16 Houses for Rent in ZIP 22602 (Shawneeland area) (from $1,645)](us-rent-shawneeland-va-22602-houses.md) — source: <https://www.aptologia.com/us/rent/shawneeland-va/22602/houses>
+- [16 Studio Apartments for Rent in Monrovia, CA (from $1,698)](us-rent-monrovia-ca-studios.md) — source: <https://www.aptologia.com/us/rent/monrovia-ca/studios>
+- [16 Studio Apartments for Rent in SeaTac, WA (from $1,288)](us-rent-seatac-wa-studios.md) — source: <https://www.aptologia.com/us/rent/seatac-wa/studios>
+- [163 Apartments for Rent in ZIP 90062 (Los Angeles area)](us-rent-los-angeles-ca-90062.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/90062>
+- [164 Houses for Rent in Avondale, AZ Under $3,000](us-rent-avondale-az-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/avondale-az/houses-under-3000>
+- [165 Apartments for Rent in ZIP 22102 (McLean area) Under $4,000](us-rent-mclean-va-22102-under-4000.md) — source: <https://www.aptologia.com/us/rent/mclean-va/22102/under-4000>
+- [167 Apartments for Rent in ZIP 75231 (Dallas area) Under $1,200](us-rent-dallas-tx-75231-under-1200.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/75231/under-1200>
+- [17 2-Bedroom Apartments for Rent in Beacon Hill, San Antonio, TX](us-rent-san-antonio-tx-beacon-hill-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/beacon-hill/2-bedrooms>
+- [17 2-Bedroom Apartments for Rent in Lufkin, TX Under $1,000](us-rent-lufkin-tx-2-bedrooms-under-1000.md) — source: <https://www.aptologia.com/us/rent/lufkin-tx/2-bedrooms-under-1000>
+- [17 2-Bedroom Apartments for Rent in ZIP 10987 (Tuxedo Park area)](us-rent-tuxedo-park-ny-10987-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/tuxedo-park-ny/10987/2-bedrooms>
+- [17 2-Bedroom Apartments for Rent in ZIP 85756 (Tucson area)](us-rent-tucson-az-85756-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/tucson-az/85756/2-bedrooms>
+- [17 2-Bedroom Houses for Rent in ZIP 85018 (Phoenix area)](us-rent-phoenix-az-85018-2-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/phoenix-az/85018/2-bedroom-houses>
+- [17 4+-Bedroom Houses for Rent in ZIP 11561 (Long Beach area)](us-rent-long-beach-ny-11561-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/long-beach-ny/11561/4-bedroom-houses>
+- [17 4+-Bedroom Houses for Rent in ZIP 50263 (Waukee area)](us-rent-waukee-ia-50263-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/waukee-ia/50263/4-bedroom-houses>
+- [17 4+-Bedroom Houses for Rent in ZIP 90045 (Los Angeles area)](us-rent-los-angeles-ca-90045-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/90045/4-bedroom-houses>
+- [17 Apartments for Rent in Ballard, Seattle, WA Under $1,200](us-rent-seattle-wa-ballard-under-1200.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/ballard/under-1200>
+- [17 Apartments for Rent in Del Rey, Los Angeles, CA Under $2,000](us-rent-los-angeles-ca-del-rey-under-2000.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/del-rey/under-2000>
+- [17 Apartments for Rent in Garden Court, Philadelphia, PA Under $1,200](us-rent-philadelphia-pa-garden-court-under-1200.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/garden-court/under-1200>
+- [17 Apartments for Rent in ZIP 06416 (Hartford area) Under $2,500](us-rent-hartford-ct-06416-under-2500.md) — source: <https://www.aptologia.com/us/rent/hartford-ct/06416/under-2500>
+- [17 Apartments for Rent in ZIP 45013 (Hamilton area) Under $1,200](us-rent-hamilton-oh-45013-under-1200.md) — source: <https://www.aptologia.com/us/rent/hamilton-oh/45013/under-1200>
+- [17 Apartments for Rent in ZIP 77583 (Iowa Colony area) with Washer and Dryer](us-rent-iowa-colony-tx-77583-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/iowa-colony-tx/77583/washer-dryer>
+- [17 Cheap Apartments for Rent in ZIP 12010 (Amsterdam area) Under $1,200](us-rent-amsterdam-ny-12010-cheap.md) — source: <https://www.aptologia.com/us/rent/amsterdam-ny/12010/cheap>
+- [17 Luxury Apartments for Rent in ZIP 37912 (Knoxville area)](us-rent-knoxville-tn-37912-luxury.md) — source: <https://www.aptologia.com/us/rent/knoxville-tn/37912/luxury>
+- [174 Apartments for Rent in ZIP 30120 (Cartersville area) Under $4,000](us-rent-cartersville-ga-30120-under-4000.md) — source: <https://www.aptologia.com/us/rent/cartersville-ga/30120/under-4000>
+- [176 Apartments for Rent in ZIP 75039 (Irving area) Under $2,000](us-rent-irving-tx-75039-under-2000.md) — source: <https://www.aptologia.com/us/rent/irving-tx/75039/under-2000>
+- [17822 Homes for Rent, Williamsport, PA: 31 from $1,350](us-rent-williamsport-pa-17822.md) — source: <https://www.aptologia.com/us/rent/williamsport-pa/17822>
+- [18 1-Bedroom Apartments for Rent in Montclair, CA Under $2,500](us-rent-montclair-ca-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/montclair-ca/1-bedroom-under-2500>
+- [18 1-Bedroom Apartments for Rent in Progress, Beaverton, OR](us-rent-beaverton-or-progress-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/beaverton-or/progress/1-bedroom>
+- [18 1-Bedroom Apartments for Rent in ZIP 11747 (Melville area)](us-rent-melville-ny-11747-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/melville-ny/11747/1-bedroom>
+- [18 Apartments for Rent in ZIP 12118 (Mechanicville area) Under $1,500](us-rent-mechanicville-ny-12118-under-1500.md) — source: <https://www.aptologia.com/us/rent/mechanicville-ny/12118/under-1500>
+- [18 Apartments for Rent in ZIP 93551 (Palmdale area) Under $1,800](us-rent-palmdale-ca-93551-under-1800.md) — source: <https://www.aptologia.com/us/rent/palmdale-ca/93551/under-1800>
+- [18 Cheap Apartments for Rent in ZIP 06830 (Greenwich area) Under $3,100](us-rent-greenwich-ct-06830-cheap.md) — source: <https://www.aptologia.com/us/rent/greenwich-ct/06830/cheap>
+- [18 Cheap Apartments for Rent in ZIP 91791 (West Covina area) Under $1,900](us-rent-west-covina-ca-91791-cheap.md) — source: <https://www.aptologia.com/us/rent/west-covina-ca/91791/cheap>
+- [18 Luxury Apartments for Rent in Pine Castle, FL (from $2,325)](us-rent-pine-castle-fl-luxury.md) — source: <https://www.aptologia.com/us/rent/pine-castle-fl/luxury>
+- [181 Apartments for Rent in Fort Worth, TX with Washer and Dryer](us-rent-fort-worth-tx-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/washer-dryer>
+- [19 1-Bedroom Apartments for Rent in Monrovia, CA Under $2,000](us-rent-monrovia-ca-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/monrovia-ca/1-bedroom-under-2000>
+- [19 1-Bedroom Apartments for Rent in Normal, IL Under $1,200](us-rent-normal-il-1-bedroom-under-1200.md) — source: <https://www.aptologia.com/us/rent/normal-il/1-bedroom-under-1200>
+- [19 3-Bedroom Houses for Rent in ZIP 33183 (Kendale Lakes area)](us-rent-kendale-lakes-fl-33183-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/kendale-lakes-fl/33183/3-bedroom-houses>
+- [19 3-Bedroom Houses for Rent in ZIP 33811 (Lakeland area)](us-rent-lakeland-fl-33811-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/lakeland-fl/33811/3-bedroom-houses>
+- [19 4+ Bedroom Homes for Rent in ZIP 33936 (Lehigh Acres area)](us-rent-lehigh-acres-fl-33936-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lehigh-acres-fl/33936/4-bedrooms>
+- [19 Apartments for Rent in ZIP 76543 (Killeen area) with a Fenced Yard](us-rent-killeen-tx-76543-with-yard.md) — source: <https://www.aptologia.com/us/rent/killeen-tx/76543/with-yard>
+- [19 Cheap Apartments for Rent in ZIP 54022 (River Falls area) Under $1,200](us-rent-river-falls-wi-54022-cheap.md) — source: <https://www.aptologia.com/us/rent/river-falls-wi/54022/cheap>
+- [19 Houses for Rent in ZIP 98664 (Vancouver area) (from $1,670)](us-rent-vancouver-wa-98664-houses.md) — source: <https://www.aptologia.com/us/rent/vancouver-wa/98664/houses>
+- [19 Luxury Apartments for Rent in ZIP 85009 (Phoenix area)](us-rent-phoenix-az-85009-luxury.md) — source: <https://www.aptologia.com/us/rent/phoenix-az/85009/luxury>
+- [192 2-Bedroom Apartments for Rent in ZIP 77494 (Katy area)](us-rent-katy-tx-77494-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/katy-tx/77494/2-bedrooms>
+- [192 3-Bedroom Homes for Rent in ZIP 30281 (Stockbridge area)](us-rent-stockbridge-ga-30281-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/stockbridge-ga/30281/3-bedrooms>
+- [195 Apartments for Rent in ZIP 27103 (Winston-Salem area) Under $1,800](us-rent-winston-salem-nc-27103-under-1800.md) — source: <https://www.aptologia.com/us/rent/winston-salem-nc/27103/under-1800>
+- [197 Apartments for Rent in Huntersville, NC Under $2,000](us-rent-huntersville-nc-under-2000.md) — source: <https://www.aptologia.com/us/rent/huntersville-nc/under-2000>
+- [2-Bedroom Apartments for Rent in Bellair-Meadowbrook Terrace, FL Under $1,500](us-rent-bellair-meadowbrook-terrace-fl-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/bellair-meadowbrook-terrace-fl/2-bedrooms-under-1500>
+- [2-Bedroom Apartments for Rent in Crystal Lake, IL Under $2,500](us-rent-crystal-lake-il-2-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/crystal-lake-il/2-bedrooms-under-2500>
+- [2-Bedroom Apartments for Rent in Gainesville, GA Under $2,000](us-rent-gainesville-ga-2-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/gainesville-ga/2-bedrooms-under-2000>
+- [2-Bedroom Apartments for Rent in Phillipsburg, NJ Under $1,800](us-rent-phillipsburg-nj-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/phillipsburg-nj/2-bedrooms-under-1800>
+- [2-Bedroom Apartments for Rent in ZIP 01002 (Amherst Town area)](us-rent-amherst-town-ma-01002-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/amherst-town-ma/01002/2-bedrooms>
+- [2-Bedroom Apartments for Rent in ZIP 21244 (Milford Mill area)](us-rent-milford-mill-md-21244-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/milford-mill-md/21244/2-bedrooms>
+- [20 3-Bedroom Apartments for Rent in Olympia, WA Under $2,000](us-rent-olympia-wa-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/olympia-wa/3-bedrooms-under-2000>
+- [20 3-Bedroom Homes for Rent in Franklinton, Columbus, OH](us-rent-columbus-oh-franklinton-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/franklinton/3-bedrooms>
+- [20 3-Bedroom Homes for Rent in ZIP 70785 (Walker area)](us-rent-walker-la-70785-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/walker-la/70785/3-bedrooms>
+- [20 4+ Bedroom Homes for Rent in ZIP 85365 (Yuma area)](us-rent-yuma-az-85365-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/yuma-az/85365/4-bedrooms>
+- [20 Apartments for Rent in ZIP 33067 (Coral Springs area) Under $2,000](us-rent-coral-springs-fl-33067-under-2000.md) — source: <https://www.aptologia.com/us/rent/coral-springs-fl/33067/under-2000>
+- [20 Apartments for Rent in ZIP 60608 (Chicago area) Under $1,200](us-rent-chicago-il-60608-under-1200.md) — source: <https://www.aptologia.com/us/rent/chicago-il/60608/under-1200>
+- [20 Cheap Apartments for Rent in ZIP 98199 (Seattle area) Under $1,600](us-rent-seattle-wa-98199-cheap.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/98199/cheap>
+- [20 Houses for Rent in ZIP 21401 (Parole area) (from $2,178)](us-rent-parole-md-21401-houses.md) — source: <https://www.aptologia.com/us/rent/parole-md/21401/houses>
+- [20 Luxury Apartments for Rent in ZIP 80219 (Denver area)](us-rent-denver-co-80219-luxury.md) — source: <https://www.aptologia.com/us/rent/denver-co/80219/luxury>
+- [20 Luxury Apartments for Rent in ZIP 94538 (Fremont area)](us-rent-fremont-ca-94538-luxury.md) — source: <https://www.aptologia.com/us/rent/fremont-ca/94538/luxury>
+- [20 Studio Apartments for Rent in Lyles-Crouch, Alexandria, VA](us-rent-alexandria-va-lyles-crouch-studios.md) — source: <https://www.aptologia.com/us/rent/alexandria-va/lyles-crouch/studios>
+- [21 2-Bedroom Apartments for Rent in Tanasbourne, Hillsboro, OR](us-rent-hillsboro-or-tanasbourne-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hillsboro-or/tanasbourne/2-bedrooms>
+- [21 3-Bedroom Houses for Rent in ZIP 32159 (Lady Lake area)](us-rent-lady-lake-fl-32159-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/lady-lake-fl/32159/3-bedroom-houses>
+- [21 Apartments for Rent in Design District, Miami, FL with Washer and Dryer](us-rent-miami-fl-design-district-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/miami-fl/design-district/washer-dryer>
+- [21 Apartments for Rent in The Hill, New Haven, CT Under $2,000](us-rent-new-haven-ct-the-hill-under-2000.md) — source: <https://www.aptologia.com/us/rent/new-haven-ct/the-hill/under-2000>
+- [21 Cheap Apartments for Rent in ZIP 61920 (Charleston area) Under $700](us-rent-charleston-il-61920-cheap.md) — source: <https://www.aptologia.com/us/rent/charleston-il/61920/cheap>
+- [21 Condos for Rent in ZIP 78758 (Austin area) (from $799)](us-rent-austin-tx-78758-condos.md) — source: <https://www.aptologia.com/us/rent/austin-tx/78758/condos>
+- [22 2-Bedroom Apartments for Rent in Berkeley, CA Under $2,000](us-rent-berkeley-ca-2-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/berkeley-ca/2-bedrooms-under-2000>
+- [22 2-Bedroom Homes for Rent in ZIP 35020 (Bessemer area)](us-rent-bessemer-al-35020-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/bessemer-al/35020/2-bedrooms>
+- [22 Apartments for Rent in ZIP 33484 (Delray Beach area) Under $1,500](us-rent-delray-beach-fl-33484-under-1500.md) — source: <https://www.aptologia.com/us/rent/delray-beach-fl/33484/under-1500>
+- [22 Cheap Apartments for Rent in ZIP 20706 (Lanham area) Under $1,500](us-rent-lanham-md-20706-cheap.md) — source: <https://www.aptologia.com/us/rent/lanham-md/20706/cheap>
+- [22 Cheap Apartments for Rent in ZIP 95113 (San Jose area) Under $2,600](us-rent-san-jose-ca-95113-cheap.md) — source: <https://www.aptologia.com/us/rent/san-jose-ca/95113/cheap>
+- [22 Houses for Rent in ZIP 20111 (Buckhall area) (from $1,300)](us-rent-buckhall-va-20111-houses.md) — source: <https://www.aptologia.com/us/rent/buckhall-va/20111/houses>
+- [22 Houses for Rent in ZIP 52245 (Iowa City area) (from $1,258)](us-rent-iowa-city-ia-52245-houses.md) — source: <https://www.aptologia.com/us/rent/iowa-city-ia/52245/houses>
+- [23 2-Bedroom Apartments for Rent in Mount Holly, NC](us-rent-mount-holly-nc-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/mount-holly-nc/2-bedrooms>
+- [23 2-Bedroom Apartments for Rent in ZIP 94560 (Newark area)](us-rent-newark-ca-94560-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/newark-ca/94560/2-bedrooms>
+- [23 3-Bedroom Apartments for Rent in Lansing, IL Under $2,000](us-rent-lansing-il-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/lansing-il/3-bedrooms-under-2000>
+- [23 3-Bedroom Houses for Rent in Briar, TX (from $1,320)](us-rent-briar-tx-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/briar-tx/3-bedroom-houses>
+- [23 3-Bedroom Houses for Rent in ZIP 85027 (Phoenix area)](us-rent-phoenix-az-85027-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/phoenix-az/85027/3-bedroom-houses>
+- [23 Apartments for Rent in Liberty, NY Under $1,500](us-rent-liberty-ny-under-1500.md) — source: <https://www.aptologia.com/us/rent/liberty-ny/under-1500>
+- [23 Apartments for Rent in ZIP 60020 (Fox Lake area) Under $2,000](us-rent-fox-lake-il-60020-under-2000.md) — source: <https://www.aptologia.com/us/rent/fox-lake-il/60020/under-2000>
+- [23 Apartments for Rent in ZIP 76302 (Wichita Falls area) Under $1,800](us-rent-wichita-falls-tx-76302-under-1800.md) — source: <https://www.aptologia.com/us/rent/wichita-falls-tx/76302/under-1800>
+- [23 Apartments for Rent in ZIP 91006 (Arcadia area) Under $2,500](us-rent-arcadia-ca-91006-under-2500.md) — source: <https://www.aptologia.com/us/rent/arcadia-ca/91006/under-2500>
+- [23 Cheap Apartments for Rent in ZIP 45044 (Middletown area) Under $950](us-rent-middletown-oh-45044-cheap.md) — source: <https://www.aptologia.com/us/rent/middletown-oh/45044/cheap>
+- [23 Houses for Rent in Westfield, Katy, TX (from $1,811)](us-rent-katy-tx-westfield-houses.md) — source: <https://www.aptologia.com/us/rent/katy-tx/westfield/houses>
+- [23 Houses for Rent in ZIP 92307 (Apple Valley area)](us-rent-apple-valley-ca-92307-houses.md) — source: <https://www.aptologia.com/us/rent/apple-valley-ca/92307/houses>
+- [23 Luxury Apartments for Rent in ZIP 85202 (Mesa area)](us-rent-mesa-az-85202-luxury.md) — source: <https://www.aptologia.com/us/rent/mesa-az/85202/luxury>
+- [23 Pet-Friendly Apartments for Rent in ZIP 75039 (Irving area)](us-rent-irving-tx-75039-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/irving-tx/75039/pet-friendly>
+- [24 3-Bedroom Apartments for Rent in Mineola, TX Under $1,800](us-rent-mineola-tx-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/mineola-tx/3-bedrooms-under-1800>
+- [24 3-Bedroom Homes for Rent in ZIP 33461 (Lake Worth Beach area)](us-rent-lake-worth-beach-fl-33461-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lake-worth-beach-fl/33461/3-bedrooms>
+- [24 3-Bedroom Homes for Rent in ZIP 85306 (Glendale area)](us-rent-glendale-az-85306-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/glendale-az/85306/3-bedrooms>
+- [24 Apartments for Rent in ZIP 91340 (San Fernando area) Under $1,800](us-rent-san-fernando-ca-91340-under-1800.md) — source: <https://www.aptologia.com/us/rent/san-fernando-ca/91340/under-1800>
+- [24 Houses for Rent in ZIP 78750 (Austin area) (from $855)](us-rent-austin-tx-78750-houses.md) — source: <https://www.aptologia.com/us/rent/austin-tx/78750/houses>
+- [24 Luxury Apartments for Rent in ZIP 80226 (Lakewood area)](us-rent-lakewood-co-80226-luxury.md) — source: <https://www.aptologia.com/us/rent/lakewood-co/80226/luxury>
+- [24 Luxury Apartments for Rent in ZIP 85248 (Chandler area)](us-rent-chandler-az-85248-luxury.md) — source: <https://www.aptologia.com/us/rent/chandler-az/85248/luxury>
+- [25 2-Bedroom Apartments for Rent in ZIP 75771 (Lindale area)](us-rent-lindale-tx-75771-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lindale-tx/75771/2-bedrooms>
+- [25 Apartments for Rent in Baldwin Park, Orlando, FL Under $3,000](us-rent-orlando-fl-baldwin-park-under-3000.md) — source: <https://www.aptologia.com/us/rent/orlando-fl/baldwin-park/under-3000>
+- [25 Apartments for Rent in Five Points, NC with a Fenced Yard](us-rent-five-points-nc-with-yard.md) — source: <https://www.aptologia.com/us/rent/five-points-nc/with-yard>
+- [25 Luxury Apartments for Rent in ZIP 27529 (Garner area)](us-rent-garner-nc-27529-luxury.md) — source: <https://www.aptologia.com/us/rent/garner-nc/27529/luxury>
+- [255 3-Bedroom Apartments for Rent in Palm Coast, FL Under $2,500](us-rent-palm-coast-fl-3-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/palm-coast-fl/3-bedrooms-under-2500>
+- [257 Apartments for Rent in Mission, TX Under $1,200](us-rent-mission-tx-under-1200.md) — source: <https://www.aptologia.com/us/rent/mission-tx/under-1200>
+- [26 1-Bedroom Apartments for Rent in ZIP 02703 (Attleboro area)](us-rent-attleboro-ma-02703-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/attleboro-ma/02703/1-bedroom>
+- [26 1-Bedroom Apartments for Rent in ZIP 32773 (Sanford area)](us-rent-sanford-fl-32773-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/sanford-fl/32773/1-bedroom>
+- [26 2-Bedroom Apartments for Rent in ZIP 92649 (Huntington Beach area)](us-rent-huntington-beach-ca-92649-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/huntington-beach-ca/92649/2-bedrooms>
+- [26 3-Bedroom Apartments for Rent in Chesapeake, VA Under $2,000](us-rent-chesapeake-va-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/chesapeake-va/3-bedrooms-under-2000>
+- [26 3-Bedroom Apartments for Rent in Rolesville, NC (from $1,720)](us-rent-rolesville-nc-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/rolesville-nc/3-bedrooms>
+- [26 3-Bedroom Homes for Rent in ZIP 35226 (Hoover area)](us-rent-hoover-al-35226-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hoover-al/35226/3-bedrooms>
+- [26 Apartments for Rent in Garden Oaks, Houston, TX Under $3,000](us-rent-houston-tx-garden-oaks-under-3000.md) — source: <https://www.aptologia.com/us/rent/houston-tx/garden-oaks/under-3000>
+- [26 Apartments for Rent in ZIP 02169 (Quincy area) with a Pool](us-rent-quincy-ma-02169-with-pool.md) — source: <https://www.aptologia.com/us/rent/quincy-ma/02169/with-pool>
+- [26 Apartments for Rent in ZIP 48310 (Sterling Heights area) Under $1,800](us-rent-sterling-heights-mi-48310-under-1800.md) — source: <https://www.aptologia.com/us/rent/sterling-heights-mi/48310/under-1800>
+- [26 Apartments for Rent in ZIP 75230 (Dallas area) Under $1,000](us-rent-dallas-tx-75230-under-1000.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/75230/under-1000>
+- [26 Cheap Apartments for Rent in ZIP 01960 (Peabody area) Under $2,300](us-rent-peabody-ma-01960-cheap.md) — source: <https://www.aptologia.com/us/rent/peabody-ma/01960/cheap>
+- [27 3-Bedroom Houses for Rent in ZIP 91335 (Los Angeles area)](us-rent-los-angeles-ca-91335-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/91335/3-bedroom-houses>
+- [27 Apartments for Rent in Lubbock, TX with a Garage](us-rent-lubbock-tx-with-garage.md) — source: <https://www.aptologia.com/us/rent/lubbock-tx/with-garage>
+- [27 Apartments for Rent in ZIP 80927 (Colorado Springs area) Under $3,000](us-rent-colorado-springs-co-80927-under-3000.md) — source: <https://www.aptologia.com/us/rent/colorado-springs-co/80927/under-3000>
+- [27 Apartments for Rent in ZIP 85201 (Mesa area) with Washer and Dryer](us-rent-mesa-az-85201-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/mesa-az/85201/washer-dryer>
+- [27 Apartments for Rent in ZIP 85326 (Buckeye area) Under $1,500](us-rent-buckeye-az-85326-under-1500.md) — source: <https://www.aptologia.com/us/rent/buckeye-az/85326/under-1500>
+- [27 Apartments for Rent in ZIP 85614 (Green Valley area) Under $1,500](us-rent-green-valley-az-85614-under-1500.md) — source: <https://www.aptologia.com/us/rent/green-valley-az/85614/under-1500>
+- [27 Cheap Apartments for Rent in ZIP 46254 (Indianapolis area) Under $1,000](us-rent-indianapolis-in-46254-cheap.md) — source: <https://www.aptologia.com/us/rent/indianapolis-in/46254/cheap>
+- [27 Cheap Apartments for Rent in ZIP 78644 (Lockhart area) Under $900](us-rent-lockhart-tx-78644-cheap.md) — source: <https://www.aptologia.com/us/rent/lockhart-tx/78644/cheap>
+- [276 Apartments for Rent in ZIP 33186 (The Crossings area) Under $3,000](us-rent-the-crossings-fl-33186-under-3000.md) — source: <https://www.aptologia.com/us/rent/the-crossings-fl/33186/under-3000>
+- [28 1-Bedroom Apartments for Rent in Uptown Square, Chicago, IL](us-rent-chicago-il-uptown-square-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/chicago-il/uptown-square/1-bedroom>
+- [28 1-Bedroom Apartments for Rent in ZIP 35222 (Birmingham area)](us-rent-birmingham-al-35222-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/birmingham-al/35222/1-bedroom>
+- [28 3-Bedroom Houses for Rent in ZIP 33129 (Miami area)](us-rent-miami-fl-33129-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/miami-fl/33129/3-bedroom-houses>
+- [28 Apartments for Rent in ZIP 38122 (Memphis area) Under $800](us-rent-memphis-tn-38122-under-800.md) — source: <https://www.aptologia.com/us/rent/memphis-tn/38122/under-800>
+- [28 Cheap Apartments for Rent in ZIP 06053 (New Britain area) Under $1,500](us-rent-new-britain-ct-06053-cheap.md) — source: <https://www.aptologia.com/us/rent/new-britain-ct/06053/cheap>
+- [28 Condos for Rent in ZIP 80301 (Boulder area) (from $898)](us-rent-boulder-co-80301-condos.md) — source: <https://www.aptologia.com/us/rent/boulder-co/80301/condos>
+- [29 1-Bedroom Apartments for Rent in ZIP 07040 (Vauxhall area)](us-rent-vauxhall-nj-07040-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/vauxhall-nj/07040/1-bedroom>
+- [29 2-Bedroom Apartments for Rent in Downtown West, St. Louis, MO](us-rent-st-louis-mo-downtown-west-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/st-louis-mo/downtown-west/2-bedrooms>
+- [29 3-Bedroom Houses for Rent in ZIP 29045 (Columbia area)](us-rent-columbia-sc-29045-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/columbia-sc/29045/3-bedroom-houses>
+- [29 3-Bedroom Houses for Rent in ZIP 85719 (Tucson area)](us-rent-tucson-az-85719-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/tucson-az/85719/3-bedroom-houses>
+- [29 Apartments for Rent in Little Italy, New York, NY](us-rent-new-york-ny-little-italy.md) — source: <https://www.aptologia.com/us/rent/new-york-ny/little-italy>
+- [29 Apartments for Rent in Midtown, Champaign, IL Under $1,200](us-rent-champaign-il-midtown-under-1200.md) — source: <https://www.aptologia.com/us/rent/champaign-il/midtown/under-1200>
+- [29 Apartments for Rent in ZIP 85310 (Glendale area) Under $2,500](us-rent-glendale-az-85310-under-2500.md) — source: <https://www.aptologia.com/us/rent/glendale-az/85310/under-2500>
+- [29 Cheap Apartments for Rent in ZIP 93010 (Camarillo area) Under $2,300](us-rent-camarillo-ca-93010-cheap.md) — source: <https://www.aptologia.com/us/rent/camarillo-ca/93010/cheap>
+- [29 Houses for Rent in Fair Oaks, VA Under $3,000](us-rent-fair-oaks-va-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/fair-oaks-va/houses-under-3000>
+- [3,797 Studio Apartments for Rent in Los Angeles, CA Under $2,500](us-rent-los-angeles-ca-studios-under-2500.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/studios-under-2500>
+- [3-Bedroom Apartments for Rent in Vickery Meadows PID, Dallas, TX](us-rent-dallas-tx-vickery-meadows-pid-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/vickery-meadows-pid/3-bedrooms>
+- [30 2-Bedroom Apartments for Rent in Ennis, TX Under $2,000](us-rent-ennis-tx-2-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/ennis-tx/2-bedrooms-under-2000>
+- [30 3-Bedroom Houses for Rent in ZIP 70726 (Denham Springs area)](us-rent-denham-springs-la-70726-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/denham-springs-la/70726/3-bedroom-houses>
+- [30 Apartments for Rent in Holly Springs, GA Under $3,000](us-rent-holly-springs-ga-under-3000.md) — source: <https://www.aptologia.com/us/rent/holly-springs-ga/under-3000>
+- [30 Apartments for Rent in Kyle, TX with a Fenced Yard](us-rent-kyle-tx-with-yard.md) — source: <https://www.aptologia.com/us/rent/kyle-tx/with-yard>
+- [31 1-Bedroom Apartments for Rent in Burlington, WA Under $2,500](us-rent-burlington-wa-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/burlington-wa/1-bedroom-under-2500>
+- [31 3-Bedroom Apartments for Rent in Orange Lake, NY](us-rent-orange-lake-ny-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/orange-lake-ny/3-bedrooms>
+- [31 4+-Bedroom Apartments for Rent in DeLand, FL Under $4,000](us-rent-deland-fl-4-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/deland-fl/4-bedrooms-under-4000>
+- [31 Apartments for Rent in ZIP 92646 (Huntington Beach area) Under $2,500](us-rent-huntington-beach-ca-92646-under-2500.md) — source: <https://www.aptologia.com/us/rent/huntington-beach-ca/92646/under-2500>
+- [31 Cheap Apartments for Rent in ZIP 78204 (San Antonio area) Under $1,100](us-rent-san-antonio-tx-78204-cheap.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/78204/cheap>
+- [31 Houses for Rent in ZIP 36867 (Phenix City area) (from $775)](us-rent-phenix-city-al-36867-houses.md) — source: <https://www.aptologia.com/us/rent/phenix-city-al/36867/houses>
+- [32 3-Bedroom Apartments for Rent in ZIP 76087 (Weatherford area)](us-rent-weatherford-tx-76087-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/weatherford-tx/76087/3-bedrooms>
+- [32 Apartments for Rent in ZIP 30224 (Griffin area) Under $1,500](us-rent-griffin-ga-30224-under-1500.md) — source: <https://www.aptologia.com/us/rent/griffin-ga/30224/under-1500>
+- [32 Apartments for Rent in ZIP 33872 (Sebring area) Under $1,800](us-rent-sebring-fl-33872-under-1800.md) — source: <https://www.aptologia.com/us/rent/sebring-fl/33872/under-1800>
+- [32 Apartments for Rent in ZIP 98059 (East Renton Highlands area) Under $2,500](us-rent-east-renton-highlands-wa-98059-under-2500.md) — source: <https://www.aptologia.com/us/rent/east-renton-highlands-wa/98059/under-2500>
+- [328 Houses for Rent in Chicago, IL Under $1,800](us-rent-chicago-il-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/chicago-il/houses-under-1800>
+- [33 1-Bedroom Apartments for Rent in ZIP 97027 (Gladstone area)](us-rent-gladstone-or-97027-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/gladstone-or/97027/1-bedroom>
+- [33 2-Bedroom Apartments for Rent in ZIP 60074 (Palatine area)](us-rent-palatine-il-60074-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/palatine-il/60074/2-bedrooms>
+- [33 3-Bedroom Homes for Rent in ZIP 92105 (San Diego area)](us-rent-san-diego-ca-92105-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-diego-ca/92105/3-bedrooms>
+- [33 Apartments for Rent in ZIP 71111 (Bossier City area) Under $1,000](us-rent-bossier-city-la-71111-under-1000.md) — source: <https://www.aptologia.com/us/rent/bossier-city-la/71111/under-1000>
+- [33 Apartments for Rent in ZIP 92399 (Yucaipa area) Under $1,800](us-rent-yucaipa-ca-92399-under-1800.md) — source: <https://www.aptologia.com/us/rent/yucaipa-ca/92399/under-1800>
+- [33 Cheap Apartments for Rent in ZIP 92701 (Santa Ana area) Under $1,900](us-rent-santa-ana-ca-92701-cheap.md) — source: <https://www.aptologia.com/us/rent/santa-ana-ca/92701/cheap>
+- [33 Houses for Rent in Brookshire, TX Under $2,500](us-rent-brookshire-tx-houses-under-2500.md) — source: <https://www.aptologia.com/us/rent/brookshire-tx/houses-under-2500>
+- [33 Luxury Apartments for Rent in ZIP 33023 (Miramar area)](us-rent-miramar-fl-33023-luxury.md) — source: <https://www.aptologia.com/us/rent/miramar-fl/33023/luxury>
+- [33 Luxury Apartments for Rent in ZIP 78729 (Austin area)](us-rent-austin-tx-78729-luxury.md) — source: <https://www.aptologia.com/us/rent/austin-tx/78729/luxury>
+- [34 1-Bedroom Apartments for Rent in ZIP 84770 (St. George area)](us-rent-st-george-ut-84770-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/st-george-ut/84770/1-bedroom>
+- [34 2-Bedroom Apartments for Rent in ZIP 79924 (El Paso area)](us-rent-el-paso-tx-79924-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/el-paso-tx/79924/2-bedrooms>
+- [34 4+-Bedroom Houses for Rent in ZIP 84020 (Draper area)](us-rent-draper-ut-84020-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/draper-ut/84020/4-bedroom-houses>
+- [34 Apartments for Rent in Lebanon, OH Under $1,800](us-rent-lebanon-oh-under-1800.md) — source: <https://www.aptologia.com/us/rent/lebanon-oh/under-1800>
+- [34 Apartments for Rent in ZIP 91355 (Santa Clarita area) Under $2,500](us-rent-santa-clarita-ca-91355-under-2500.md) — source: <https://www.aptologia.com/us/rent/santa-clarita-ca/91355/under-2500>
+- [34 Cheap Apartments for Rent in ZIP 95831 (Sacramento area) Under $1,700](us-rent-sacramento-ca-95831-cheap.md) — source: <https://www.aptologia.com/us/rent/sacramento-ca/95831/cheap>
+- [35 4+ Bedroom Homes for Rent in ZIP 33020 (Hollywood area)](us-rent-hollywood-fl-33020-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hollywood-fl/33020/4-bedrooms>
+- [35 Apartments for Rent in ZIP 61244 (East Moline area)](us-rent-east-moline-il-61244.md) — source: <https://www.aptologia.com/us/rent/east-moline-il/61244>
+- [35 Apartments for Rent in ZIP 80917 (Colorado Springs area) Under $1,000](us-rent-colorado-springs-co-80917-under-1000.md) — source: <https://www.aptologia.com/us/rent/colorado-springs-co/80917/under-1000>
+- [35 Houses for Rent in ZIP 61802 (Urbana area) (from $1,015)](us-rent-urbana-il-61802-houses.md) — source: <https://www.aptologia.com/us/rent/urbana-il/61802/houses>
+- [35 Luxury Apartments for Rent in ZIP 85138 (Maricopa area)](us-rent-maricopa-az-85138-luxury.md) — source: <https://www.aptologia.com/us/rent/maricopa-az/85138/luxury>
+- [36 3-Bedroom Apartments for Rent in ZIP 53154 (Oak Creek area)](us-rent-oak-creek-wi-53154-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/oak-creek-wi/53154/3-bedrooms>
+- [36 Apartments for Rent in ZIP 12205 (Roessleville area) Under $3,000](us-rent-roessleville-ny-12205-under-3000.md) — source: <https://www.aptologia.com/us/rent/roessleville-ny/12205/under-3000>
+- [36 Apartments for Rent in ZIP 28460 (North Topsail Beach area) Under $1,800](us-rent-north-topsail-beach-nc-28460-under-1800.md) — source: <https://www.aptologia.com/us/rent/north-topsail-beach-nc/28460/under-1800>
+- [36 Apartments for Rent in ZIP 60409 (Calumet City area) Under $2,000](us-rent-calumet-city-il-60409-under-2000.md) — source: <https://www.aptologia.com/us/rent/calumet-city-il/60409/under-2000>
+- [36 Apartments for Rent in ZIP 77801 (Bryan area) Under $800](us-rent-bryan-tx-77801-under-800.md) — source: <https://www.aptologia.com/us/rent/bryan-tx/77801/under-800>
+- [36 Apartments for Rent in ZIP 95351 (Modesto area) Under $1,800](us-rent-modesto-ca-95351-under-1800.md) — source: <https://www.aptologia.com/us/rent/modesto-ca/95351/under-1800>
+- [36 Apartments for Rent in ZIP 98467 (University Place area) Under $2,000](us-rent-university-place-wa-98467-under-2000.md) — source: <https://www.aptologia.com/us/rent/university-place-wa/98467/under-2000>
+- [36 Cheap Apartments for Rent in ZIP 55416 (St. Louis Park area) Under $1,200](us-rent-st-louis-park-mn-55416-cheap.md) — source: <https://www.aptologia.com/us/rent/st-louis-park-mn/55416/cheap>
+- [36 Luxury Apartments for Rent in Slabtown, Portland, OR](us-rent-portland-or-slabtown-luxury.md) — source: <https://www.aptologia.com/us/rent/portland-or/slabtown/luxury>
+- [37 2-Bedroom Apartments for Rent in Commerce, TX Under $1,500](us-rent-commerce-tx-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/commerce-tx/2-bedrooms-under-1500>
+- [37 3-Bedroom Homes for Rent in Myrtle Grove, FL (from $1,156)](us-rent-myrtle-grove-fl-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/myrtle-grove-fl/3-bedrooms>
+- [37 Apartments for Rent in ZIP 92264 (Palm Springs area) Under $1,800](us-rent-palm-springs-ca-92264-under-1800.md) — source: <https://www.aptologia.com/us/rent/palm-springs-ca/92264/under-1800>
+- [37 Houses for Rent in Dublin, OH (from $1,569)](us-rent-dublin-oh-houses.md) — source: <https://www.aptologia.com/us/rent/dublin-oh/houses>
+- [38 1-Bedroom Apartments for Rent in Titusville, FL (from $999)](us-rent-titusville-fl-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/titusville-fl/1-bedroom>
+- [38 1-Bedroom Apartments for Rent in ZIP 33610 (Tampa area)](us-rent-tampa-fl-33610-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/tampa-fl/33610/1-bedroom>
+- [38 2-Bedroom Homes for Rent in ZIP 55125 (Woodbury area)](us-rent-woodbury-mn-55125-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/woodbury-mn/55125/2-bedrooms>
+- [38 Apartments for Rent in Cottonwood, AZ Under $1,500](us-rent-cottonwood-az-under-1500.md) — source: <https://www.aptologia.com/us/rent/cottonwood-az/under-1500>
+- [38 Apartments for Rent in Groves, TX Under $2,500](us-rent-groves-tx-under-2500.md) — source: <https://www.aptologia.com/us/rent/groves-tx/under-2500>
+- [38 Apartments for Rent in ZIP 33401 (West Palm Beach area) Under $1,500](us-rent-west-palm-beach-fl-33401-under-1500.md) — source: <https://www.aptologia.com/us/rent/west-palm-beach-fl/33401/under-1500>
+- [38 Houses for Rent in ZIP 84721 (Cedar City area) (from $884)](us-rent-cedar-city-ut-84721-houses.md) — source: <https://www.aptologia.com/us/rent/cedar-city-ut/84721/houses>
+- [39 2-Bedroom Apartments for Rent in Concord, NC Under $1,200](us-rent-concord-nc-2-bedrooms-under-1200.md) — source: <https://www.aptologia.com/us/rent/concord-nc/2-bedrooms-under-1200>
+- [39 2-Bedroom Apartments for Rent in Passaic, NJ (from $1,735)](us-rent-passaic-nj-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/passaic-nj/2-bedrooms>
+- [39 3-Bedroom Apartments for Rent in ZIP 85020 (Phoenix area)](us-rent-phoenix-az-85020-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/phoenix-az/85020/3-bedrooms>
+- [39 Apartments for Rent in ZIP 80550 (Windsor area) Under $3,000](us-rent-windsor-co-80550-under-3000.md) — source: <https://www.aptologia.com/us/rent/windsor-co/80550/under-3000>
+- [39 Cheap Apartments for Rent in ZIP 19151 (Philadelphia area) Under $1,100](us-rent-philadelphia-pa-19151-cheap.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/19151/cheap>
+- [390 Apartments for Rent in ZIP 75231 (Dallas area) Under $2,000](us-rent-dallas-tx-75231-under-2000.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/75231/under-2000>
+- [4+-Bedroom Houses for Rent in ZIP 29579 (Carolina Forest area)](us-rent-carolina-forest-sc-29579-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/carolina-forest-sc/29579/4-bedroom-houses>
+- [40 1-Bedroom Apartments for Rent in Denison, TX Under $1,500](us-rent-denison-tx-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/denison-tx/1-bedroom-under-1500>
+- [40 Apartments for Rent in ZIP 77840 (College Station area) with a Pool](us-rent-college-station-tx-77840-with-pool.md) — source: <https://www.aptologia.com/us/rent/college-station-tx/77840/with-pool>
+- [40 Apartments for Rent in ZIP 98446 (Tacoma area) Under $2,500](us-rent-tacoma-wa-98446-under-2500.md) — source: <https://www.aptologia.com/us/rent/tacoma-wa/98446/under-2500>
+- [40 Cheap Apartments for Rent in ZIP 54304 (Ashwaubenon area) Under $1,000](us-rent-ashwaubenon-wi-54304-cheap.md) — source: <https://www.aptologia.com/us/rent/ashwaubenon-wi/54304/cheap>
+- [41 Cheap Apartments for Rent in ZIP 30354 (Atlanta area) Under $1,200](us-rent-atlanta-ga-30354-cheap.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/30354/cheap>
+- [41 Houses for Rent in North Topsail Beach, NC (from $1,500)](us-rent-north-topsail-beach-nc-houses.md) — source: <https://www.aptologia.com/us/rent/north-topsail-beach-nc/houses>
+- [42 2-Bedroom Apartments for Rent in Wake Forest, NC](us-rent-wake-forest-nc-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/wake-forest-nc/2-bedrooms>
+- [42 2-Bedroom Apartments for Rent in ZIP 46805 (Fort Wayne area)](us-rent-fort-wayne-in-46805-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/fort-wayne-in/46805/2-bedrooms>
+- [42 3-Bedroom Apartments for Rent in Navarre, FL Under $2,500](us-rent-navarre-fl-3-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/navarre-fl/3-bedrooms-under-2500>
+- [42 3-Bedroom Homes for Rent in ZIP 80525 (Fort Collins area)](us-rent-fort-collins-co-80525-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/fort-collins-co/80525/3-bedrooms>
+- [42 3-Bedroom Houses for Rent in ZIP 30188 (Woodstock area)](us-rent-woodstock-ga-30188-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/woodstock-ga/30188/3-bedroom-houses>
+- [42 Apartments for Rent in Kissimmee, FL with a Fenced Yard](us-rent-kissimmee-fl-with-yard.md) — source: <https://www.aptologia.com/us/rent/kissimmee-fl/with-yard>
+- [42 Cheap Apartments for Rent in Wilkes-Barre, PA Under $1,200](us-rent-wilkes-barre-pa-cheap.md) — source: <https://www.aptologia.com/us/rent/wilkes-barre-pa/cheap>
+- [42 Luxury Apartments for Rent in ZIP 06902 (Stamford area)](us-rent-stamford-ct-06902-luxury.md) — source: <https://www.aptologia.com/us/rent/stamford-ct/06902/luxury>
+- [43 2-Bedroom Apartments for Rent in Burlington, NC Under $1,200](us-rent-burlington-nc-2-bedrooms-under-1200.md) — source: <https://www.aptologia.com/us/rent/burlington-nc/2-bedrooms-under-1200>
+- [43 2-Bedroom Apartments for Rent in ZIP 98023 (Federal Way area)](us-rent-federal-way-wa-98023-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/federal-way-wa/98023/2-bedrooms>
+- [43 3-Bedroom Houses for Rent in ZIP 30011 (Auburn area)](us-rent-auburn-ga-30011-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/auburn-ga/30011/3-bedroom-houses>
+- [43 Cheap Apartments for Rent in ZIP 97211 (Portland area) Under $1,200](us-rent-portland-or-97211-cheap.md) — source: <https://www.aptologia.com/us/rent/portland-or/97211/cheap>
+- [43 Townhomes for Rent in Leander, TX (from $1,069)](us-rent-leander-tx-townhomes.md) — source: <https://www.aptologia.com/us/rent/leander-tx/townhomes>
+- [43023 Apartments for Rent, Granville South, OH: 22 from $998](us-rent-granville-south-oh-43023.md) — source: <https://www.aptologia.com/us/rent/granville-south-oh/43023>
+- [44 1-Bedroom Apartments for Rent in ZIP 91103 (Pasadena area)](us-rent-pasadena-ca-91103-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/pasadena-ca/91103/1-bedroom>
+- [44 2-Bedroom Apartments for Rent in ZIP 77504 (Pasadena area)](us-rent-pasadena-tx-77504-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/pasadena-tx/77504/2-bedrooms>
+- [44 Apartments for Rent in Lower Garden District, New Orleans, LA Under $2,000](us-rent-new-orleans-la-lower-garden-district-under-2000.md) — source: <https://www.aptologia.com/us/rent/new-orleans-la/lower-garden-district/under-2000>
+- [44 Apartments for Rent in ZIP 01720 (Boston area) Under $2,500](us-rent-boston-ma-01720-under-2500.md) — source: <https://www.aptologia.com/us/rent/boston-ma/01720/under-2500>
+- [44 Apartments for Rent in ZIP 48170 (Plymouth area) Under $1,500](us-rent-plymouth-mi-48170-under-1500.md) — source: <https://www.aptologia.com/us/rent/plymouth-mi/48170/under-1500>
+- [45 1-Bedroom Apartments for Rent in ZIP 21090 (Linthicum area)](us-rent-linthicum-md-21090-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/linthicum-md/21090/1-bedroom>
+- [45 1-Bedroom Apartments for Rent in ZIP 28054 (Gastonia area)](us-rent-gastonia-nc-28054-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/gastonia-nc/28054/1-bedroom>
+- [45 2-Bedroom Apartments for Rent in Brookdale, NJ Under $3,000](us-rent-brookdale-nj-2-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/brookdale-nj/2-bedrooms-under-3000>
+- [45 2-Bedroom Apartments for Rent in ZIP 90013 (Los Angeles area)](us-rent-los-angeles-ca-90013-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/90013/2-bedrooms>
+- [45 3-Bedroom Houses for Rent in Panthersville, GA (from $1,399)](us-rent-panthersville-ga-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/panthersville-ga/3-bedroom-houses>
+- [45 Apartments for Rent in Sanford, FL with a Garage](us-rent-sanford-fl-with-garage.md) — source: <https://www.aptologia.com/us/rent/sanford-fl/with-garage>
+- [45 Townhomes for Rent in ZIP 27502 (Apex area) (from $1,779)](us-rent-apex-nc-27502-townhomes.md) — source: <https://www.aptologia.com/us/rent/apex-nc/27502/townhomes>
+- [46 1-Bedroom Apartments for Rent in ZIP 95831 (Sacramento area)](us-rent-sacramento-ca-95831-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/sacramento-ca/95831/1-bedroom>
+- [46 Apartments for Rent in Vista Center, NJ Under $4,000](us-rent-vista-center-nj-under-4000.md) — source: <https://www.aptologia.com/us/rent/vista-center-nj/under-4000>
+- [46 Cheap Apartments for Rent in ZIP 38501 (Cookeville area) Under $1,000](us-rent-cookeville-tn-38501-cheap.md) — source: <https://www.aptologia.com/us/rent/cookeville-tn/38501/cheap>
+- [48 3-Bedroom Houses for Rent in ZIP 28027 (Concord area)](us-rent-concord-nc-28027-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/concord-nc/28027/3-bedroom-houses>
+- [48 Cheap Apartments for Rent in Irondale, GA Under $1,400](us-rent-irondale-ga-cheap.md) — source: <https://www.aptologia.com/us/rent/irondale-ga/cheap>
+- [49 Luxury Apartments for Rent in ZIP 19123 (Philadelphia area)](us-rent-philadelphia-pa-19123-luxury.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/19123/luxury>
+- [50 3-Bedroom Houses for Rent in Alpharetta, GA (from $1,995)](us-rent-alpharetta-ga-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/alpharetta-ga/3-bedroom-houses>
+- [50 Apartments for Rent in South Fulton, GA with a Pool](us-rent-south-fulton-ga-with-pool.md) — source: <https://www.aptologia.com/us/rent/south-fulton-ga/with-pool>
+- [50 Apartments for Rent in ZIP 76309 (Wichita Falls area) Under $1,200](us-rent-wichita-falls-tx-76309-under-1200.md) — source: <https://www.aptologia.com/us/rent/wichita-falls-tx/76309/under-1200>
+- [50 Cheap Apartments for Rent in ZIP 85037 (Phoenix area) Under $1,600](us-rent-phoenix-az-85037-cheap.md) — source: <https://www.aptologia.com/us/rent/phoenix-az/85037/cheap>
+- [50 Houses for Rent in ZIP 32822 (Orlando area) (from $1,073)](us-rent-orlando-fl-32822-houses.md) — source: <https://www.aptologia.com/us/rent/orlando-fl/32822/houses>
+- [51 Cheap Apartments for Rent in ZIP 81501 (Grand Junction area) Under $950](us-rent-grand-junction-co-81501-cheap.md) — source: <https://www.aptologia.com/us/rent/grand-junction-co/81501/cheap>
+- [52 Apartments for Rent in ZIP 85345 (Peoria area) Under $1,200](us-rent-peoria-az-85345-under-1200.md) — source: <https://www.aptologia.com/us/rent/peoria-az/85345/under-1200>
+- [52 Studio Apartments for Rent in Arlington, TX (from $728)](us-rent-arlington-tx-studios.md) — source: <https://www.aptologia.com/us/rent/arlington-tx/studios>
+- [53 Apartments for Rent in ZIP 55122 (Eagan area) Under $1,500](us-rent-eagan-mn-55122-under-1500.md) — source: <https://www.aptologia.com/us/rent/eagan-mn/55122/under-1500>
+- [54 2-Bedroom Apartments for Rent in Seabrook, TX Under $4,000](us-rent-seabrook-tx-2-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/seabrook-tx/2-bedrooms-under-4000>
+- [54 Apartments for Rent in Jamaica Plain, Boston, MA Under $2,500](us-rent-boston-ma-jamaica-plain-under-2500.md) — source: <https://www.aptologia.com/us/rent/boston-ma/jamaica-plain/under-2500>
+- [54 Apartments for Rent in ZIP 23510 (Norfolk area) Under $2,000](us-rent-norfolk-va-23510-under-2000.md) — source: <https://www.aptologia.com/us/rent/norfolk-va/23510/under-2000>
+- [54 Apartments for Rent in ZIP 27330 (Sanford area) Under $1,500](us-rent-sanford-nc-27330-under-1500.md) — source: <https://www.aptologia.com/us/rent/sanford-nc/27330/under-1500>
+- [54 Apartments for Rent in ZIP 38108 (Memphis area) Under $1,200](us-rent-memphis-tn-38108-under-1200.md) — source: <https://www.aptologia.com/us/rent/memphis-tn/38108/under-1200>
+- [549 2-Bedroom Apartments for Rent in Greensboro, NC Under $1,500](us-rent-greensboro-nc-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/greensboro-nc/2-bedrooms-under-1500>
+- [56 1-Bedroom Houses for Rent in Fort Worth, TX (from $688)](us-rent-fort-worth-tx-1-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/1-bedroom-houses>
+- [56 Apartments for Rent in ZIP 78537 (Donna area) Under $1,500](us-rent-donna-tx-78537-under-1500.md) — source: <https://www.aptologia.com/us/rent/donna-tx/78537/under-1500>
+- [57 2-Bedroom Apartments for Rent in Hancock, Austin, TX](us-rent-austin-tx-hancock-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/austin-tx/hancock/2-bedrooms>
+- [58 1-Bedroom Apartments for Rent in ZIP 98116 (Seattle area)](us-rent-seattle-wa-98116-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/98116/1-bedroom>
+- [58 Apartments for Rent in ZIP 30096 (Duluth area) with a Pool](us-rent-duluth-ga-30096-with-pool.md) — source: <https://www.aptologia.com/us/rent/duluth-ga/30096/with-pool>
+- [58 Apartments for Rent in ZIP 33015 (Country Club area) with Washer and Dryer](us-rent-country-club-fl-33015-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/country-club-fl/33015/washer-dryer>
+- [58 Cheap Apartments for Rent in ZIP 15203 (Pittsburgh area) Under $1,400](us-rent-pittsburgh-pa-15203-cheap.md) — source: <https://www.aptologia.com/us/rent/pittsburgh-pa/15203/cheap>
+- [59 3-Bedroom Homes for Rent in ZIP 34714 (Clermont area)](us-rent-clermont-fl-34714-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/clermont-fl/34714/3-bedrooms>
+- [59 Apartments for Rent in ZIP 33903 (North Fort Myers area) Under $1,200](us-rent-north-fort-myers-fl-33903-under-1200.md) — source: <https://www.aptologia.com/us/rent/north-fort-myers-fl/33903/under-1200>
+- [62 Apartments for Rent in ZIP 45429 (Dayton area) Under $1,500](us-rent-dayton-oh-45429-under-1500.md) — source: <https://www.aptologia.com/us/rent/dayton-oh/45429/under-1500>
+- [63 2-Bedroom Apartments for Rent in LaGrange, GA Under $1,200](us-rent-lagrange-ga-2-bedrooms-under-1200.md) — source: <https://www.aptologia.com/us/rent/lagrange-ga/2-bedrooms-under-1200>
+- [63 3-Bedroom Homes for Rent in ZIP 77382 (The Woodlands area)](us-rent-the-woodlands-tx-77382-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/the-woodlands-tx/77382/3-bedrooms>
+- [64 Apartments for Rent in ZIP 47130 (Jeffersonville area) Under $1,200](us-rent-jeffersonville-in-47130-under-1200.md) — source: <https://www.aptologia.com/us/rent/jeffersonville-in/47130/under-1200>
+- [65 Cheap Apartments for Rent in ZIP 77429 (Houston area) Under $1,500](us-rent-houston-tx-77429-cheap.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77429/cheap>
+- [65 Condos for Rent in Edgewater, Miami, FL (from $2,120)](us-rent-miami-fl-edgewater-condos.md) — source: <https://www.aptologia.com/us/rent/miami-fl/edgewater/condos>
+- [66 1-Bedroom Apartments for Rent in ZIP 75075 (Plano area)](us-rent-plano-tx-75075-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/plano-tx/75075/1-bedroom>
+- [68 1-Bedroom Apartments for Rent in Hickory, NC Under $1,500](us-rent-hickory-nc-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/hickory-nc/1-bedroom-under-1500>
+- [68 3-Bedroom Houses for Rent in ZIP 33133 (Miami area)](us-rent-miami-fl-33133-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/miami-fl/33133/3-bedroom-houses>
+- [68 4+-Bedroom Houses for Rent in ZIP 55414 (Minneapolis area)](us-rent-minneapolis-mn-55414-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/minneapolis-mn/55414/4-bedroom-houses>
+- [68 Apartments for Rent in Painesville, OH Under $1,500](us-rent-painesville-oh-under-1500.md) — source: <https://www.aptologia.com/us/rent/painesville-oh/under-1500>
+- [68 Apartments for Rent in Totem Lake, Kirkland, WA (from $1,118)](us-rent-kirkland-wa-totem-lake.md) — source: <https://www.aptologia.com/us/rent/kirkland-wa/totem-lake>
+- [68 Apartments for Rent in ZIP 98107 (Seattle area) Under $1,200](us-rent-seattle-wa-98107-under-1200.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/98107/under-1200>
+- [69 3-Bedroom Homes for Rent in ZIP 46205 (Indianapolis area)](us-rent-indianapolis-in-46205-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/indianapolis-in/46205/3-bedrooms>
+- [70 1-Bedroom Apartments for Rent in ZIP 01702 (Framingham area)](us-rent-framingham-ma-01702-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/framingham-ma/01702/1-bedroom>
+- [70 3-Bedroom Homes for Rent in ZIP 36330 (Enterprise area)](us-rent-enterprise-al-36330-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/enterprise-al/36330/3-bedrooms>
+- [71 Apartments for Rent in ZIP 33544 (Wesley Chapel area) Under $2,500](us-rent-wesley-chapel-fl-33544-under-2500.md) — source: <https://www.aptologia.com/us/rent/wesley-chapel-fl/33544/under-2500>
+- [72 3-Bedroom Apartments for Rent in ZIP 06608 (Bridgeport area)](us-rent-bridgeport-ct-06608-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/bridgeport-ct/06608/3-bedrooms>
+- [73 Apartments for Rent in ZIP 10550 (Mount Vernon area) Under $3,000](us-rent-mount-vernon-ny-10550-under-3000.md) — source: <https://www.aptologia.com/us/rent/mount-vernon-ny/10550/under-3000>
+- [73 Apartments for Rent in ZIP 53140 (Kenosha area) Under $1,800](us-rent-kenosha-wi-53140-under-1800.md) — source: <https://www.aptologia.com/us/rent/kenosha-wi/53140/under-1800>
+- [74 1-Bedroom Apartments for Rent in Mansfield, TX Under $2,000](us-rent-mansfield-tx-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/mansfield-tx/1-bedroom-under-2000>
+- [74 Cheap Apartments for Rent in ZIP 84115 (South Salt Lake area) Under $1,100](us-rent-south-salt-lake-ut-84115-cheap.md) — source: <https://www.aptologia.com/us/rent/south-salt-lake-ut/84115/cheap>
+- [76 2-Bedroom Apartments for Rent in Casselberry, FL Under $2,000](us-rent-casselberry-fl-2-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/casselberry-fl/2-bedrooms-under-2000>
+- [76 3-Bedroom Homes for Rent in ZIP 33991 (Cape Coral area)](us-rent-cape-coral-fl-33991-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/cape-coral-fl/33991/3-bedrooms>
+- [76 4+-Bedroom Houses for Rent in Acworth, GA (from $2,100)](us-rent-acworth-ga-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/acworth-ga/4-bedroom-houses>
+- [78 Apartments for Rent in ZIP 75150 (Mesquite area) Under $1,200](us-rent-mesquite-tx-75150-under-1200.md) — source: <https://www.aptologia.com/us/rent/mesquite-tx/75150/under-1200>
+- [79 1-Bedroom Apartments for Rent in Concord, NC Under $1,500](us-rent-concord-nc-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/concord-nc/1-bedroom-under-1500>
+- [79 Apartments for Rent in ZIP 60202 (Evanston area) Under $1,800](us-rent-evanston-il-60202-under-1800.md) — source: <https://www.aptologia.com/us/rent/evanston-il/60202/under-1800>
+- [83 4+-Bedroom Apartments for Rent in Chicago, IL Under $1,800](us-rent-chicago-il-4-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/chicago-il/4-bedrooms-under-1800>
+- [88 Apartments for Rent in ZIP 99223 (Spokane area) Under $1,800](us-rent-spokane-wa-99223-under-1800.md) — source: <https://www.aptologia.com/us/rent/spokane-wa/99223/under-1800>
+- [90 1-Bedroom Apartments for Rent in ZIP 70116 (New Orleans area)](us-rent-new-orleans-la-70116-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/new-orleans-la/70116/1-bedroom>
+- [90 Apartments for Rent in ZIP 79761 (Odessa area) Under $2,000](us-rent-odessa-tx-79761-under-2000.md) — source: <https://www.aptologia.com/us/rent/odessa-tx/79761/under-2000>
+- [92 1-Bedroom Apartments for Rent in Gainesville, GA Under $1,800](us-rent-gainesville-ga-1-bedroom-under-1800.md) — source: <https://www.aptologia.com/us/rent/gainesville-ga/1-bedroom-under-1800>
+- [92 3-Bedroom Homes for Rent in ZIP 77022 (Houston area)](us-rent-houston-tx-77022-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77022/3-bedrooms>
+- [96 Apartments for Rent in Horizon City, TX Under $2,000](us-rent-horizon-city-tx-under-2000.md) — source: <https://www.aptologia.com/us/rent/horizon-city-tx/under-2000>
+- [98 2-Bedroom Apartments for Rent in ZIP 70506 (Lafayette area)](us-rent-lafayette-la-70506-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lafayette-la/70506/2-bedrooms>
+- [99 Houses for Rent in Warrensville Heights, OH Under $2,000](us-rent-warrensville-heights-oh-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/warrensville-heights-oh/houses-under-2000>
+- [Apartments for Rent Near Gainesville Station: 10](us-rent-near-gainesville-station-tx.md) — source: <https://www.aptologia.com/us/rent/near/gainesville-station-tx>
+- [Apartments for Rent Near Houston Methodist Baytown Hospital: 177](us-rent-near-houston-methodist-baytown-hospital-tx.md) — source: <https://www.aptologia.com/us/rent/near/houston-methodist-baytown-hospital-tx>
+- [Apartments for Rent Near Lakewood Station: 76](us-rent-near-lakewood-station-wa.md) — source: <https://www.aptologia.com/us/rent/near/lakewood-station-wa>
+- [Apartments for Rent Near Pleasant Hill / Contra Costa Centre Station: 112](us-rent-near-pleasant-hill-contra-costa-centre-station-ca.md) — source: <https://www.aptologia.com/us/rent/near/pleasant-hill-contra-costa-centre-station-ca>
+- [Apartments for Rent Near Tampa International Airport: 2,319](us-rent-near-tampa-international-airport-fl.md) — source: <https://www.aptologia.com/us/rent/near/tampa-international-airport-fl>
+- [Apartments for Rent Near Wekiva Springs: 232](us-rent-near-wekiva-springs-fl.md) — source: <https://www.aptologia.com/us/rent/near/wekiva-springs-fl>
+- [Apartments for Rent in Chinatown, San Francisco, CA Under $2,500](us-rent-san-francisco-ca-chinatown-under-2500.md) — source: <https://www.aptologia.com/us/rent/san-francisco-ca/chinatown/under-2500>
+- [Apartments for Rent in Gateway Village Historic District,…](us-rent-bridgeport-ct-gateway-village-historic-district-under-2000.md) — source: <https://www.aptologia.com/us/rent/bridgeport-ct/gateway-village-historic-district/under-2000>
+- [Apartments for Rent in Grand Boulevard, Chicago, IL Under $1,500](us-rent-chicago-il-grand-boulevard-under-1500.md) — source: <https://www.aptologia.com/us/rent/chicago-il/grand-boulevard/under-1500>
+- [Apartments for Rent in Main Street Historic District, Willimantic,…](us-rent-willimantic-ct-main-street-historic-district-under-2000.md) — source: <https://www.aptologia.com/us/rent/willimantic-ct/main-street-historic-district/under-2000>
+- [Apartments for Rent in Peaceful Valley, Spokane, WA Under $2,500](us-rent-spokane-wa-peaceful-valley-under-2500.md) — source: <https://www.aptologia.com/us/rent/spokane-wa/peaceful-valley/under-2500>
+- [Apartments for Rent in Socorro, TX: 53 from $875](us-rent-socorro-tx.md) — source: <https://www.aptologia.com/us/rent/socorro-tx>
+- [Apartments for Rent in Suburban Westville Historic District, New…](us-rent-new-haven-ct-suburban-westville-historic-district-under-2000.md) — source: <https://www.aptologia.com/us/rent/new-haven-ct/suburban-westville-historic-district/under-2000>
+- [Apartments for Rent in Uphams Corner, Boston, MA Under $4,000](us-rent-boston-ma-uphams-corner-under-4000.md) — source: <https://www.aptologia.com/us/rent/boston-ma/uphams-corner/under-4000>
+- [Apartments for Rent in Wildhorse, San Antonio, TX Under $2,000](us-rent-san-antonio-tx-wildhorse-under-2000.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/wildhorse/under-2000>
+- [Apartments for Rent in Woodland Hills, Atlanta, GA Under $1,500](us-rent-atlanta-ga-woodland-hills-under-1500.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/woodland-hills/under-1500>
+- [Apartments for Rent in ZIP 01930 (Gloucester area) Under $2,500](us-rent-gloucester-ma-01930-under-2500.md) — source: <https://www.aptologia.com/us/rent/gloucester-ma/01930/under-2500>
+- [Apartments for Rent in ZIP 06032 (Newington area) Under $2,000](us-rent-newington-ct-06032-under-2000.md) — source: <https://www.aptologia.com/us/rent/newington-ct/06032/under-2000>
+- [Apartments for Rent in ZIP 06032 (Newington area) Under $3,000](us-rent-newington-ct-06032-under-3000.md) — source: <https://www.aptologia.com/us/rent/newington-ct/06032/under-3000>
+- [Apartments for Rent in ZIP 07740 (Long Branch area) Under $2,000](us-rent-long-branch-nj-07740-under-2000.md) — source: <https://www.aptologia.com/us/rent/long-branch-nj/07740/under-2000>
+- [Apartments for Rent in ZIP 15202 (Bellevue area) Under $1,500](us-rent-bellevue-pa-15202-under-1500.md) — source: <https://www.aptologia.com/us/rent/bellevue-pa/15202/under-1500>
+- [Apartments for Rent in ZIP 15204 (Pittsburgh area) Under $1,200](us-rent-pittsburgh-pa-15204-under-1200.md) — source: <https://www.aptologia.com/us/rent/pittsburgh-pa/15204/under-1200>
+- [Apartments for Rent in ZIP 20874 (Germantown area) with a Pool](us-rent-germantown-md-20874-with-pool.md) — source: <https://www.aptologia.com/us/rent/germantown-md/20874/with-pool>
+- [Apartments for Rent in ZIP 21212 (Baltimore area) Under $1,000](us-rent-baltimore-md-21212-under-1000.md) — source: <https://www.aptologia.com/us/rent/baltimore-md/21212/under-1000>
+- [Apartments for Rent in ZIP 28803 (Asheville area) Under $1,800](us-rent-asheville-nc-28803-under-1800.md) — source: <https://www.aptologia.com/us/rent/asheville-nc/28803/under-1800>
+- [Apartments for Rent in ZIP 33431 (Boca Raton area) Under $2,500](us-rent-boca-raton-fl-33431-under-2500.md) — source: <https://www.aptologia.com/us/rent/boca-raton-fl/33431/under-2500>
+- [Apartments for Rent in ZIP 33563 (Plant City area) Under $1,800](us-rent-plant-city-fl-33563-under-1800.md) — source: <https://www.aptologia.com/us/rent/plant-city-fl/33563/under-1800>
+- [Apartments for Rent in ZIP 33853 (Lake Wales area) Under $1,000](us-rent-lake-wales-fl-33853-under-1000.md) — source: <https://www.aptologia.com/us/rent/lake-wales-fl/33853/under-1000>
+- [Apartments for Rent in ZIP 33896 (Poinciana area) Under $2,500](us-rent-poinciana-fl-33896-under-2500.md) — source: <https://www.aptologia.com/us/rent/poinciana-fl/33896/under-2500>
+- [Apartments for Rent in ZIP 34990 (Palm City area) Under $3,000](us-rent-palm-city-fl-34990-under-3000.md) — source: <https://www.aptologia.com/us/rent/palm-city-fl/34990/under-3000>
+- [Apartments for Rent in ZIP 37072 (Nashville area) Under $1,800](us-rent-nashville-tn-37072-under-1800.md) — source: <https://www.aptologia.com/us/rent/nashville-tn/37072/under-1800>
+- [Apartments for Rent in ZIP 37922 (Knoxville area) Under $1,800](us-rent-knoxville-tn-37922-under-1800.md) — source: <https://www.aptologia.com/us/rent/knoxville-tn/37922/under-1800>
+- [Apartments for Rent in ZIP 44905 (Mansfield area) Under $1,200](us-rent-mansfield-oh-44905-under-1200.md) — source: <https://www.aptologia.com/us/rent/mansfield-oh/44905/under-1200>
+- [Apartments for Rent in ZIP 46112 (Brownsburg area) Under $1,800](us-rent-brownsburg-in-46112-under-1800.md) — source: <https://www.aptologia.com/us/rent/brownsburg-in/46112/under-1800>
+- [Apartments for Rent in ZIP 46975 (Rochester area) Under $1,000](us-rent-rochester-in-46975-under-1000.md) — source: <https://www.aptologia.com/us/rent/rochester-in/46975/under-1000>
+- [Apartments for Rent in ZIP 52240 (Iowa City area) Under $1,200](us-rent-iowa-city-ia-52240-under-1200.md) — source: <https://www.aptologia.com/us/rent/iowa-city-ia/52240/under-1200>
+- [Apartments for Rent in ZIP 53214 (West Allis area) Under $1,500](us-rent-west-allis-wi-53214-under-1500.md) — source: <https://www.aptologia.com/us/rent/west-allis-wi/53214/under-1500>
+- [Apartments for Rent in ZIP 53575 (Fitchburg area) Under $2,000](us-rent-fitchburg-wi-53575-under-2000.md) — source: <https://www.aptologia.com/us/rent/fitchburg-wi/53575/under-2000>
+- [Apartments for Rent in ZIP 55330 (Elk River area) Under $2,000](us-rent-elk-river-mn-55330-under-2000.md) — source: <https://www.aptologia.com/us/rent/elk-river-mn/55330/under-2000>
+- [Apartments for Rent in ZIP 55372 (Prior Lake area) Under $1,800](us-rent-prior-lake-mn-55372-under-1800.md) — source: <https://www.aptologia.com/us/rent/prior-lake-mn/55372/under-1800>
+- [Apartments for Rent in ZIP 56560 (Moorhead area) Under $1,000](us-rent-moorhead-mn-56560-under-1000.md) — source: <https://www.aptologia.com/us/rent/moorhead-mn/56560/under-1000>
+- [Apartments for Rent in ZIP 60154 (Westchester area) Under $2,500](us-rent-westchester-il-60154-under-2500.md) — source: <https://www.aptologia.com/us/rent/westchester-il/60154/under-2500>
+- [Apartments for Rent in ZIP 64079 (Platte City area) Under $1,800](us-rent-platte-city-mo-64079-under-1800.md) — source: <https://www.aptologia.com/us/rent/platte-city-mo/64079/under-1800>
+- [Apartments for Rent in ZIP 64130 (Kansas City area) Under $1,000](us-rent-kansas-city-mo-64130-under-1000.md) — source: <https://www.aptologia.com/us/rent/kansas-city-mo/64130/under-1000>
+- [Apartments for Rent in ZIP 65583 (Waynesville area) Under $800](us-rent-waynesville-mo-65583-under-800.md) — source: <https://www.aptologia.com/us/rent/waynesville-mo/65583/under-800>
+- [Apartments for Rent in ZIP 70802 (Baton Rouge area) Under $1,200](us-rent-baton-rouge-la-70802-under-1200.md) — source: <https://www.aptologia.com/us/rent/baton-rouge-la/70802/under-1200>
+- [Apartments for Rent in ZIP 71104 (Shreveport area) Under $1,500](us-rent-shreveport-la-71104-under-1500.md) — source: <https://www.aptologia.com/us/rent/shreveport-la/71104/under-1500>
+- [Apartments for Rent in ZIP 71115 (Shreveport area) Under $1,000](us-rent-shreveport-la-71115-under-1000.md) — source: <https://www.aptologia.com/us/rent/shreveport-la/71115/under-1000>
+- [Apartments for Rent in ZIP 76012 (Arlington area) Under $1,800](us-rent-arlington-tx-76012-under-1800.md) — source: <https://www.aptologia.com/us/rent/arlington-tx/76012/under-1800>
+- [Apartments for Rent in ZIP 76155 (Fort Worth area) Under $1,500](us-rent-fort-worth-tx-76155-under-1500.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/76155/under-1500>
+- [Apartments for Rent in ZIP 76901 (Grape Creek area) Under $1,800](us-rent-grape-creek-tx-76901-under-1800.md) — source: <https://www.aptologia.com/us/rent/grape-creek-tx/76901/under-1800>
+- [Apartments for Rent in ZIP 77642 (Port Arthur area) Under $1,800](us-rent-port-arthur-tx-77642-under-1800.md) — source: <https://www.aptologia.com/us/rent/port-arthur-tx/77642/under-1800>
+- [Apartments for Rent in ZIP 78244 (San Antonio area) Under $1,800](us-rent-san-antonio-tx-78244-under-1800.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/78244/under-1800>
+- [Apartments for Rent in ZIP 78676 (Wimberley area) Under $3,000](us-rent-wimberley-tx-78676-under-3000.md) — source: <https://www.aptologia.com/us/rent/wimberley-tx/78676/under-3000>
+- [Apartments for Rent in ZIP 84088 (West Jordan area) Under $1,800](us-rent-west-jordan-ut-84088-under-1800.md) — source: <https://www.aptologia.com/us/rent/west-jordan-ut/84088/under-1800>
+- [Apartments for Rent in ZIP 89433 (Sun Valley area) Under $2,000](us-rent-sun-valley-nv-89433-under-2000.md) — source: <https://www.aptologia.com/us/rent/sun-valley-nv/89433/under-2000>
+- [Apartments for Rent in ZIP 90023 (Los Angeles area) Under $2,500](us-rent-los-angeles-ca-90023-under-2500.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/90023/under-2500>
+- [Apartments for Rent in ZIP 91042 (Los Angeles area) Under $2,500](us-rent-los-angeles-ca-91042-under-2500.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/91042/under-2500>
+- [Apartments for Rent in ZIP 91913 (Chula Vista area) with a Pool](us-rent-chula-vista-ca-91913-with-pool.md) — source: <https://www.aptologia.com/us/rent/chula-vista-ca/91913/with-pool>
+- [Apartments for Rent in ZIP 92243 (El Centro area) Under $1,500](us-rent-el-centro-ca-92243-under-1500.md) — source: <https://www.aptologia.com/us/rent/el-centro-ca/92243/under-1500>
+- [Apartments for Rent in ZIP 95661 (Roseville area) Under $1,800](us-rent-roseville-ca-95661-under-1800.md) — source: <https://www.aptologia.com/us/rent/roseville-ca/95661/under-1800>
+- [Apartments for Rent in ZIP 95826 (Sacramento area) Under $2,000](us-rent-sacramento-ca-95826-under-2000.md) — source: <https://www.aptologia.com/us/rent/sacramento-ca/95826/under-2000>
+- [Apartments for Rent in ZIP 95961 (Plumas Lake area) Under $1,800](us-rent-plumas-lake-ca-95961-under-1800.md) — source: <https://www.aptologia.com/us/rent/plumas-lake-ca/95961/under-1800>
+- [Apartments for Rent in ZIP 98926 (Ellensburg area) Under $2,000](us-rent-ellensburg-wa-98926-under-2000.md) — source: <https://www.aptologia.com/us/rent/ellensburg-wa/98926/under-2000>
+- [Average Rent in Aransas Pass, TX: $1,100/mo (Dec 2026)](us-rent-aransas-pass-tx-average-rent.md) — source: <https://www.aptologia.com/us/rent/aransas-pass-tx/average-rent>
+- [Average Rent in Aurora, IL: $2,138/mo (Dec 2026)](us-rent-aurora-il-average-rent.md) — source: <https://www.aptologia.com/us/rent/aurora-il/average-rent>
+- [Average Rent in Ballpark (South Salt Lake, UT): $1,702/mo (Dec 2026)](us-rent-south-salt-lake-ut-ballpark-average-rent.md) — source: <https://www.aptologia.com/us/rent/south-salt-lake-ut/ballpark/average-rent>
+- [Average Rent in Beverly, NJ: $1,969/mo (Dec 2026)](us-rent-beverly-nj-average-rent.md) — source: <https://www.aptologia.com/us/rent/beverly-nj/average-rent>
+- [Average Rent in Bohemia, NY: $2,620/mo (Dec 2026)](us-rent-bohemia-ny-average-rent.md) — source: <https://www.aptologia.com/us/rent/bohemia-ny/average-rent>
+- [Average Rent in Capitol View (Atlanta, GA): $2,163/mo (Dec 2026)](us-rent-atlanta-ga-capitol-view-average-rent.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/capitol-view/average-rent>
+- [Average Rent in Carrollton, GA: $1,350/mo (Dec 2026)](us-rent-carrollton-ga-average-rent.md) — source: <https://www.aptologia.com/us/rent/carrollton-ga/average-rent>
+- [Average Rent in Converse, TX: $1,600/mo (Dec 2026)](us-rent-converse-tx-average-rent.md) — source: <https://www.aptologia.com/us/rent/converse-tx/average-rent>
+- [Average Rent in Des Plaines, IL: $1,950/mo (Dec 2026)](us-rent-des-plaines-il-average-rent.md) — source: <https://www.aptologia.com/us/rent/des-plaines-il/average-rent>
+- [Average Rent in Doral (Miami Springs, FL): $2,100/mo (Dec 2026)](us-rent-miami-springs-fl-doral-average-rent.md) — source: <https://www.aptologia.com/us/rent/miami-springs-fl/doral/average-rent>
+- [Average Rent in Downtown (Sacramento, CA): $1,975/mo (Dec 2026)](us-rent-sacramento-ca-downtown-average-rent.md) — source: <https://www.aptologia.com/us/rent/sacramento-ca/downtown/average-rent>
+- [Average Rent in Fort Stockton, TX: $1,199/mo (Dec 2026)](us-rent-fort-stockton-tx-average-rent.md) — source: <https://www.aptologia.com/us/rent/fort-stockton-tx/average-rent>
+- [Average Rent in Greensboro, NC: $1,318/mo (Dec 2026)](us-rent-greensboro-nc-average-rent.md) — source: <https://www.aptologia.com/us/rent/greensboro-nc/average-rent>
+- [Average Rent in Kings Mountain, NC: $1,364/mo (Dec 2026)](us-rent-kings-mountain-nc-average-rent.md) — source: <https://www.aptologia.com/us/rent/kings-mountain-nc/average-rent>
+- [Average Rent in Lakewood, CA: $2,730/mo (Dec 2026)](us-rent-lakewood-ca-average-rent.md) — source: <https://www.aptologia.com/us/rent/lakewood-ca/average-rent>
+- [Average Rent in Metro South Historic District (Middletown, CT): $1,700/mo (Dec 2026)](us-rent-middletown-ct-metro-south-historic-district-average-rent.md) — source: <https://www.aptologia.com/us/rent/middletown-ct/metro-south-historic-district/average-rent>
+- [Average Rent in Newark, OH: $1,127/mo (Dec 2026)](us-rent-newark-oh-average-rent.md) — source: <https://www.aptologia.com/us/rent/newark-oh/average-rent>
+- [Average Rent in Oxford, GA: $1,623/mo (Dec 2026)](us-rent-oxford-ga-average-rent.md) — source: <https://www.aptologia.com/us/rent/oxford-ga/average-rent>
+- [Average Rent in Rensselaer, NY: $1,755/mo (Dec 2026)](us-rent-rensselaer-ny-average-rent.md) — source: <https://www.aptologia.com/us/rent/rensselaer-ny/average-rent>
+- [Average Rent in Rochester Hills, MI: $1,824/mo (Dec 2026)](us-rent-rochester-hills-mi-average-rent.md) — source: <https://www.aptologia.com/us/rent/rochester-hills-mi/average-rent>
+- [Average Rent in Roosevelt (Seattle, WA): $1,992/mo (Dec 2026)](us-rent-seattle-wa-roosevelt-average-rent.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/roosevelt/average-rent>
+- [Average Rent in Seabrook, TX: $1,364/mo (Dec 2026)](us-rent-seabrook-tx-average-rent.md) — source: <https://www.aptologia.com/us/rent/seabrook-tx/average-rent>
+- [Average Rent in Stone Oak (San Antonio, TX): $1,475/mo (Dec 2026)](us-rent-san-antonio-tx-stone-oak-average-rent.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/stone-oak/average-rent>
+- [Average Rent in Studio City Neighborhood Council District (Los Angeles, CA): $2,839/mo (Dec 2026)](us-rent-los-angeles-ca-studio-city-neighborhood-council-district-average-rent.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/studio-city-neighborhood-council-district/average-rent>
+- [Average Rent in West Covina, CA: $2,443/mo (Dec 2026)](us-rent-west-covina-ca-average-rent.md) — source: <https://www.aptologia.com/us/rent/west-covina-ca/average-rent>
+- [Average Rent in Winward (Katy, TX): $2,000/mo (Dec 2026)](us-rent-katy-tx-winward-average-rent.md) — source: <https://www.aptologia.com/us/rent/katy-tx/winward/average-rent>
+- [Average Rent in ZIP 01104 (Springfield, MA): $1,700/mo (Dec 2026)](us-rent-springfield-ma-01104-average-rent.md) — source: <https://www.aptologia.com/us/rent/springfield-ma/01104/average-rent>
+- [Average Rent in ZIP 06070 (Simsbury Center, CT): $2,343/mo (Dec 2026)](us-rent-simsbury-center-ct-06070-average-rent.md) — source: <https://www.aptologia.com/us/rent/simsbury-center-ct/06070/average-rent>
+- [Average Rent in ZIP 08012 (Blackwood, NJ): $1,745/mo (Dec 2026)](us-rent-blackwood-nj-08012-average-rent.md) — source: <https://www.aptologia.com/us/rent/blackwood-nj/08012/average-rent>
+- [Average Rent in ZIP 08302 (Bridgeton, NJ): $1,500/mo (Dec 2026)](us-rent-bridgeton-nj-08302-average-rent.md) — source: <https://www.aptologia.com/us/rent/bridgeton-nj/08302/average-rent>
+- [Average Rent in ZIP 08751 (Dover Beaches South, NJ): $2,500/mo (Dec 2026)](us-rent-dover-beaches-south-nj-08751-average-rent.md) — source: <https://www.aptologia.com/us/rent/dover-beaches-south-nj/08751/average-rent>
+- [Average Rent in ZIP 28204 (Charlotte, NC): $1,630/mo (Dec 2026)](us-rent-charlotte-nc-28204-average-rent.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/28204/average-rent>
+- [Average Rent in ZIP 30317 (Atlanta, GA): $2,300/mo (Dec 2026)](us-rent-atlanta-ga-30317-average-rent.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/30317/average-rent>
+- [Average Rent in ZIP 33032 (Homestead, FL): $2,700/mo (Dec 2026)](us-rent-homestead-fl-33032-average-rent.md) — source: <https://www.aptologia.com/us/rent/homestead-fl/33032/average-rent>
+- [Average Rent in ZIP 33036 (Islamorada, Village of Islands, FL): $5,950/mo (Dec 2026)](us-rent-islamorada-village-of-islands-fl-33036-average-rent.md) — source: <https://www.aptologia.com/us/rent/islamorada-village-of-islands-fl/33036/average-rent>
+- [Average Rent in ZIP 35208 (Birmingham, AL): $1,100/mo (Dec 2026)](us-rent-birmingham-al-35208-average-rent.md) — source: <https://www.aptologia.com/us/rent/birmingham-al/35208/average-rent>
+- [Average Rent in ZIP 36606 (Mobile, AL): $1,260/mo (Dec 2026)](us-rent-mobile-al-36606-average-rent.md) — source: <https://www.aptologia.com/us/rent/mobile-al/36606/average-rent>
+- [Average Rent in ZIP 37076 (Nashville, TN): $1,525/mo (Dec 2026)](us-rent-nashville-tn-37076-average-rent.md) — source: <https://www.aptologia.com/us/rent/nashville-tn/37076/average-rent>
+- [Average Rent in ZIP 37110 (McMinnville, TN): $908/mo (Dec 2026)](us-rent-mcminnville-tn-37110-average-rent.md) — source: <https://www.aptologia.com/us/rent/mcminnville-tn/37110/average-rent>
+- [Average Rent in ZIP 46516 (Elkhart, IN): $1,117/mo (Dec 2026)](us-rent-elkhart-in-46516-average-rent.md) — source: <https://www.aptologia.com/us/rent/elkhart-in/46516/average-rent>
+- [Average Rent in ZIP 48103 (Ann Arbor, MI): $1,704/mo (Dec 2026)](us-rent-ann-arbor-mi-48103-average-rent.md) — source: <https://www.aptologia.com/us/rent/ann-arbor-mi/48103/average-rent>
+- [Average Rent in ZIP 49442 (Muskegon, MI): $1,128/mo (Dec 2026)](us-rent-muskegon-mi-49442-average-rent.md) — source: <https://www.aptologia.com/us/rent/muskegon-mi/49442/average-rent>
+- [Average Rent in ZIP 53726 (Madison, WI): $1,350/mo (Dec 2026)](us-rent-madison-wi-53726-average-rent.md) — source: <https://www.aptologia.com/us/rent/madison-wi/53726/average-rent>
+- [Average Rent in ZIP 53963 (Waupun, WI): $1,099/mo (Dec 2026)](us-rent-waupun-wi-53963-average-rent.md) — source: <https://www.aptologia.com/us/rent/waupun-wi/53963/average-rent>
+- [Average Rent in ZIP 55792 (Virginia, MN): $895/mo (Dec 2026)](us-rent-virginia-mn-55792-average-rent.md) — source: <https://www.aptologia.com/us/rent/virginia-mn/55792/average-rent>
+- [Average Rent in ZIP 60532 (Lisle, IL): $1,965/mo (Dec 2026)](us-rent-lisle-il-60532-average-rent.md) — source: <https://www.aptologia.com/us/rent/lisle-il/60532/average-rent>
+- [Average Rent in ZIP 60647 (Chicago, IL): $2,300/mo (Dec 2026)](us-rent-chicago-il-60647-average-rent.md) — source: <https://www.aptologia.com/us/rent/chicago-il/60647/average-rent>
+- [Average Rent in ZIP 70112 (New Orleans, LA): $2,000/mo (Dec 2026)](us-rent-new-orleans-la-70112-average-rent.md) — source: <https://www.aptologia.com/us/rent/new-orleans-la/70112/average-rent>
+- [Average Rent in ZIP 70665 (Sulphur, LA): $1,900/mo (Dec 2026)](us-rent-sulphur-la-70665-average-rent.md) — source: <https://www.aptologia.com/us/rent/sulphur-la/70665/average-rent>
+- [Average Rent in ZIP 71291 (Claiborne, LA): $1,200/mo (Dec 2026)](us-rent-claiborne-la-71291-average-rent.md) — source: <https://www.aptologia.com/us/rent/claiborne-la/71291/average-rent>
+- [Average Rent in ZIP 75226 (Dallas, TX): $1,772/mo (Dec 2026)](us-rent-dallas-tx-75226-average-rent.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/75226/average-rent>
+- [Average Rent in ZIP 76137 (Fort Worth, TX): $1,848/mo (Dec 2026)](us-rent-fort-worth-tx-76137-average-rent.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/76137/average-rent>
+- [Average Rent in ZIP 76227 (Cross Roads, TX): $2,095/mo (Dec 2026)](us-rent-cross-roads-tx-76227-average-rent.md) — source: <https://www.aptologia.com/us/rent/cross-roads-tx/76227/average-rent>
+- [Average Rent in ZIP 77407 (Houston, TX): $2,084/mo (Dec 2026)](us-rent-houston-tx-77407-average-rent.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77407/average-rent>
+- [Average Rent in ZIP 91763 (Montclair, CA): $2,568/mo (Dec 2026)](us-rent-montclair-ca-91763-average-rent.md) — source: <https://www.aptologia.com/us/rent/montclair-ca/91763/average-rent>
+- [Average Rent in ZIP 91910 (Chula Vista, CA): $2,300/mo (Dec 2026)](us-rent-chula-vista-ca-91910-average-rent.md) — source: <https://www.aptologia.com/us/rent/chula-vista-ca/91910/average-rent>
+- [Average Rent in ZIP 94549 (Lafayette, CA): $3,195/mo (Dec 2026)](us-rent-lafayette-ca-94549-average-rent.md) — source: <https://www.aptologia.com/us/rent/lafayette-ca/94549/average-rent>
+- [Average Rent in ZIP 95367 (Riverbank, CA): $2,050/mo (Dec 2026)](us-rent-riverbank-ca-95367-average-rent.md) — source: <https://www.aptologia.com/us/rent/riverbank-ca/95367/average-rent>
+- [Average Rent in ZIP 98092 (Auburn, WA): $2,080/mo (Dec 2026)](us-rent-auburn-wa-98092-average-rent.md) — source: <https://www.aptologia.com/us/rent/auburn-wa/98092/average-rent>
+- [Cheap Apartments for Rent in Spring Hill Historic District,…](us-rent-somerville-ma-spring-hill-historic-district-cheap.md) — source: <https://www.aptologia.com/us/rent/somerville-ma/spring-hill-historic-district/cheap>
+- [Cheap Apartments for Rent in Sunnyslope, Phoenix, AZ Under $950](us-rent-phoenix-az-sunnyslope-cheap.md) — source: <https://www.aptologia.com/us/rent/phoenix-az/sunnyslope/cheap>
+- [Cheap Apartments for Rent in ZIP 64804 (Joplin area) Under $850](us-rent-joplin-mo-64804-cheap.md) — source: <https://www.aptologia.com/us/rent/joplin-mo/64804/cheap>
+- [Luxury Apartments for Rent in ZIP 29418 (North Charleston area)](us-rent-north-charleston-sc-29418-luxury.md) — source: <https://www.aptologia.com/us/rent/north-charleston-sc/29418/luxury>
+- [Off Campus Housing Near ODU: 217 Apartments for Rent](us-rent-near-old-dominion-university-va.md) — source: <https://www.aptologia.com/us/rent/near/old-dominion-university-va>
+- [Off Campus Housing Near Pacific Northwest University of Health Sciences: 55 Apartments for Rent](us-rent-near-pacific-northwest-university-of-health-sciences-wa.md) — source: <https://www.aptologia.com/us/rent/near/pacific-northwest-university-of-health-sciences-wa>
+- [Off Campus Housing Near Pennsylvania State University Penn State York: 216 Apartments for Rent](us-rent-near-pennsylvania-state-university-penn-state-york-pa.md) — source: <https://www.aptologia.com/us/rent/near/pennsylvania-state-university-penn-state-york-pa>
+- [Off Campus Housing Near SCC: 3,841 Apartments for Rent](us-rent-near-seattle-central-college-wa.md) — source: <https://www.aptologia.com/us/rent/near/seattle-central-college-wa>
+- [Off Campus Housing Near Webber International University: 76 Apartments for Rent](us-rent-near-webber-international-university-fl.md) — source: <https://www.aptologia.com/us/rent/near/webber-international-university-fl>
+- [Pet-Friendly Apartments for Rent in Columbia City, Seattle, WA](us-rent-seattle-wa-columbia-city-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/columbia-city/pet-friendly>
+- [Pet-Friendly Apartments for Rent in Interlocken, Broomfield, CO](us-rent-broomfield-co-interlocken-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/broomfield-co/interlocken/pet-friendly>
+- [Pet-Friendly Apartments for Rent in ZIP 23320 (Chesapeake area)](us-rent-chesapeake-va-23320-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/chesapeake-va/23320/pet-friendly>
+- [Pet-Friendly Apartments for Rent in ZIP 28211 (Charlotte area)](us-rent-charlotte-nc-28211-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/28211/pet-friendly>
+- [Pet-Friendly Apartments for Rent in ZIP 92025 (Escondido area)](us-rent-escondido-ca-92025-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/escondido-ca/92025/pet-friendly>
+- [Section 8 Apartments for Rent in ZIP 19124 (Philadelphia area)](us-rent-philadelphia-pa-19124-section-8.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/19124/section-8>
+- [Section 8 Apartments for Rent in ZIP 19144 (Philadelphia area)](us-rent-philadelphia-pa-19144-section-8.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/19144/section-8>
